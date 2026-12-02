@@ -1,4 +1,15 @@
 contact:
+- inCitation: true
+  individual:
+    email: alex.hare@hakai.org
+    name: Hare, Alex
+    orcid: https://orcid.org/0000-0002-3800-5830
+    position: Oceanographer
+  roles:
+  - author
+  - pointOfContact
+  - custodian
+  - principalInvestigator
 - inCitation: false
   organization:
     city: Campbell River
@@ -21,17 +32,6 @@ contact:
     url: https://tula.org
   roles:
   - funder
-- inCitation: true
-  individual:
-    email: alex.hare@hakai.org
-    name: Hare, Alex
-    orcid: https://orcid.org/0000-0002-3800-5830
-    position: Oceanographer
-  roles:
-  - author
-  - pointOfContact
-  - custodian
-  - principalInvestigator
 distribution:
 - name:
     en: Data Access Request Form
@@ -41,7 +41,7 @@ distribution:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
-  url: https://hecate.hakai.org/auth/access-request.php
+  url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/qfcm-8w14
 identification:
   abstract:
     en: 'This dataset contains measured and derived seawater properties of the inorganic
@@ -98,11 +98,6 @@ identification:
       à comprendre la dynamique des systèmes de carbonates inorganiques de l''eau
       de mer, en mettant l''accent sur l''acidification des océans et la dynamique
       de l''oxygène dissous, dans les fjords du nord-est de l''océan Pacifique.'
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
   associated_resources: []
   dates:
     creation: '2019-06-24'
@@ -156,7 +151,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-02T22:17:26.257Z'
+    revision: '2026-12-02T22:21:30.264Z'
   history:
   - scope: Dataset
   identifier: 3802d5c7-b0db-4792-bed9-af49b0727cce
