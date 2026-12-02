@@ -674,7 +674,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-02T16:05:31.871Z</gco:DateTime>
+        <gco:DateTime>2026-12-02T16:07:41.801Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1512,13 +1512,8 @@
       </mri:resourceConstraints>
       <mri:resourceConstraints>
         <mco:MD_Constraints>
-          <mco:useLimitation xsi:type="lan:PT_FreeText_PropertyType">
-            <gco:CharacterString>Not all data has been QC&#39;d. If it does not include flags associated with data then it has not been through QC process. This file contains all data from all surveys and locations, and will be published to ERDDAP portal for better access and filtering of data types in the future.</gco:CharacterString>
-            <lan:PT_FreeText>
-              <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-                <lan:LocalisedCharacterString locale="#fr">Toutes les données n&#39;ont pas fait l&#39;objet d&#39;un contrôle qualité. S&#39;il n&#39;inclut pas de drapeaux associés aux données, cela signifie qu&#39;il n&#39;a pas fait l&#39;objet d&#39;un processus de contrôle qualité. Ce fichier contient toutes les données de toutes les enquêtes et de tous les sites, et sera publié sur le portail ERDDAP pour un meilleur accès et un meilleur filtrage des types de données à l&#39;avenir.</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
+          <mco:useLimitation>
+            <gco:CharacterString></gco:CharacterString>
           </mco:useLimitation>
         </mco:MD_Constraints>
       </mri:resourceConstraints>
