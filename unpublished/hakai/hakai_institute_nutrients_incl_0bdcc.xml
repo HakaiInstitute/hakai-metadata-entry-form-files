@@ -674,7 +674,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-10-08T20:49:25.905Z</gco:DateTime>
+        <gco:DateTime>2026-12-02T16:05:31.871Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1764,19 +1764,24 @@
           <mrd:onLine>
             <cit:CI_OnlineResource>
               <cit:linkage>
-                <gco:CharacterString>https://drive.google.com/file/d/12DCt71Qdx5Rgwrst_zgWtrYCCI_jt5Me/view?usp=drive_link</gco:CharacterString>
+                <gco:CharacterString>https://catalogue.hakai.org/erddap/tabledap/HakaiNutrientSampleResearch.html</gco:CharacterString>
               </cit:linkage>
               <cit:protocol>
                 <gco:CharacterString>WWW:LINK</gco:CharacterString>
               </cit:protocol>
-              <cit:name>
-                <gco:CharacterString>Hakai Institute Nutrients including Nitrate-Nitrite, Silicate, Phosphate, All Data from all Surveys and Locations</gco:CharacterString>
-              </cit:name>
-              <cit:description xsi:type="lan:PT_FreeText_PropertyType">
-                <gco:CharacterString>Includes Provisional and QC&#39;d data (Data has been QC&#39;d if includes flags)</gco:CharacterString>
+              <cit:name xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Nutrients data including Nitrate-Nitrite, Silicate, Phosphate, from all Surveys and Locations</gco:CharacterString>
                 <lan:PT_FreeText>
                   <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-                    <lan:LocalisedCharacterString locale="#fr">Comprend les données provisoires et les données de contrôle de la qualité (les données ont été soumises à un contrôle qualité si elles incluent des drapeaux)</lan:LocalisedCharacterString>
+                    <lan:LocalisedCharacterString locale="#fr">Données sur les nutriments, y compris les nitrates, les nitrites, les silicates et les phosphates, provenant de toutes les enquêtes et de tous les sites</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:name>
+              <cit:description xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Research-ready nutrient data made available on ERDDAP</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Données nutritionnelles prêtes pour la recherche mises à disposition sur ERDDAP</lan:LocalisedCharacterString>
                   </lan:textGroup>
                 </lan:PT_FreeText>
               </cit:description>
