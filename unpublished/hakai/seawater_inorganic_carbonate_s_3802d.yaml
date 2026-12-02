@@ -1,0 +1,212 @@
+contact:
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - owner
+  - distributor
+  - publisher
+- inCitation: false
+  organization:
+    city: Vancouver
+    country: Canada
+    name: Tula Foundation
+    ror: https://ror.org/0029jxk29
+    url: https://tula.org
+  roles:
+  - funder
+- inCitation: true
+  individual:
+    email: alex.hare@hakai.org
+    name: Hare, Alex
+    orcid: https://orcid.org/0000-0002-3800-5830
+    position: Oceanographer
+  roles:
+  - author
+  - pointOfContact
+  - custodian
+  - principalInvestigator
+distribution:
+- name:
+    en: Data Access Request Form
+    fr: Formulaire de demande d'accès aux données
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://hecate.hakai.org/auth/access-request.php
+identification:
+  abstract:
+    en: 'This dataset contains measured and derived seawater properties of the inorganic
+      carbonate system, and oceanographic seawater properties and nutrient concentrations
+      required for computing the derived parameters, from Bute, Knight, and Toba inlets,
+      collected from June 24 to June 27, 2019. Measured inorganic carbonate system
+      properties include seawater CO2 partial pressure (pCO2, in microatmospheres:
+      uatm) and total inorganic carbon (TCO2, in micromoles per kilogram of seawater:
+      umol kg). Derived inorganic carbonate system properties include total alkalinity
+      (TA, in micromoles per kilogram of seawater: umol kg), pH (on the total hydrogen
+      scale: pH_T), and Calcium Carbonate (CaCO3) saturation states (Omega) for both
+      aragonite and calcite. Inorganic carbon and nutrient properties were determined
+      from bottle samples collected at the surface and up to 11 additional depths
+      at 2 to 10 different stations in each fjord, from Niskin water samplers individually
+      instrumented with an RBR Solo pressure sensor to determine depth. Inorganic
+      carbonate system measurements and derived properties were calculated following
+      Evans et al. 2025 but used the carbonate acid dissociation constant from Waters
+      et al. 2014 to account for low-salinity in some surface samples. Nutrient concentrations
+      include phosphate (PO4) and silicate (SiO2), and were determined as reported
+      in St. Pierre et al. 2021. In situ temperature was measured from Conductivity-Temperature-Depth
+      (CTD) sensor profiles collected within 30 minutes of Niskin water sampling and
+      processed according to manufacturer recommendations or Halverson et al. 2017
+      for CTDs from Seabird Instruments Inc. and RBR, respectively. This dataset was
+      collected as part of the Hakai Institute’s effort to understand seawater inorganic
+      carbonate system dynamics, with a specific emphasis on ocean acidification and
+      dissolved oxygen dynamics, in fjords of the NE Pacific Ocean.'
+    fr: 'Cet ensemble de données contient les propriétés de l''eau de mer mesurées
+      et dérivées du système de carbonates inorganiques, ainsi que les propriétés
+      océanographiques de l''eau de mer et les concentrations de nutriments requises
+      pour le calcul des paramètres dérivés, dans les entrées de Bute, Knight et Toba,
+      collectées du 24 au 27 juin 2019. Les propriétés mesurées du système de carbonate
+      inorganique comprennent la pression partielle du CO2 de l''eau de mer (pCO2,
+      en microatmosphères : uatm) et le carbone inorganique total (TCO2, en micromoles
+      par kilogramme d''eau de mer : umol kg). Les propriétés dérivées du système
+      de carbonate inorganique comprennent l''alcalinité totale (TA, en micromoles
+      par kilogramme d''eau de mer : umol kg), le pH (sur l''échelle de l''hydrogène
+      total : pH_T) et les états de saturation du carbonate de calcium (CaCO3) (Omega)
+      pour l''aragonite et la calcite. Les propriétés du carbone inorganique et des
+      nutriments ont été déterminées à partir d''échantillons de bouteilles prélevés
+      à la surface et jusqu''à 11 profondeurs supplémentaires à 2 à 10 stations différentes
+      dans chaque fjord, à partir d''échantillonneurs d''eau Niskin équipés individuellement
+      d''un capteur de pression RBR Solo pour déterminer la profondeur. Les mesures
+      du système de carbonate inorganique et les propriétés dérivées ont été calculées
+      selon Evans et al. 2025, mais ont utilisé la constante de dissociation des acides
+      carbonatés de Waters et al. 2014 pour tenir compte de la faible salinité de
+      certains échantillons de surface. Les concentrations de nutriments comprennent
+      le phosphate (PO4) et le silicate (SiO2), et ont été déterminées comme indiqué
+      dans Saint-Pierre et al. 2021. La température in situ a été mesurée à partir
+      de profils de capteurs de conductivité-température-profondeur (CTD) collectés
+      dans les 30 minutes suivant l''échantillonnage de l''eau par Niskin et traités
+      conformément aux recommandations du fabricant ou Halverson et al. 2017 pour
+      les CTD de Seabird Instruments Inc. et RBR, respectivement. Cet ensemble de
+      données a été collecté dans le cadre des efforts de l''Institut Hakai visant
+      à comprendre la dynamique des systèmes de carbonates inorganiques de l''eau
+      de mer, en mettant l''accent sur l''acidification des océans et la dynamique
+      de l''oxygène dissous, dans les fjords du nord-est de l''océan Pacifique.'
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  associated_resources: []
+  dates:
+    creation: '2019-06-24'
+  edition: '1.0'
+  identifier: https://doi.org/10.21966/qfcm-8w14
+  keywords:
+    default:
+      en:
+      - carbon dioxide
+      - nutrients
+      - temperature
+      - salinity
+      - total inorganic carbon
+      - pH
+      - saturation state
+      - Bute Inlet
+      - Knight Inlet
+      - Toba Inlet
+    eov:
+      en:
+      - nutrients
+      - inorganicCarbon
+      - subSurfaceTemperature
+      - seaSurfaceTemperature
+      - subSurfaceSalinity
+      - seaSurfaceSalinity
+      fr:
+      - Nutriments
+      - Carbone inorganique
+      - Température sous la surface
+      - Température de surface
+      - Salinité sous la surface
+      - Salinité de surface
+  progress_code: completed
+  project:
+  - Oceanography
+  status: submitted
+  temporal_begin: '2019-06-24T19:00:00.000Z'
+  temporal_end: '2019-06-27T19:00:00.000Z'
+  title:
+    en: Seawater Inorganic Carbonate System Measurements and Derived Parameters from
+      Bottle Samples and Corresponding CTD Measurements Collected in Bute, Knight,
+      and Toba Inlets Between June 24 and June 27, 2019
+    fr: Mesures du système de carbonate inorganique d'eau de mer et paramètres dérivés
+      à partir d'échantillons de bouteilles et de mesures CTD correspondantes collectées
+      dans les entrées de Bute, Knight et Toba entre le 24 et le 27 juin 2019
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-02T21:18:11.974Z'
+  history:
+  - scope: Dataset
+  identifier: 3802d5c7-b0db-4792-bed9-af49b0727cce
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/kkyYD3P5m3RzgZcsj1ZVVpkjJ5G3/-P0d2VTZhG21kr1vNV35
+  naming_authority: ca.cioos
+  use_constraints:
+    licence:
+      code: CC-BY-SA-4.0
+      title:
+        en: Creative Commons Attribution 4.0 Attribution-ShareAlike
+      url: https://creativecommons.org/licenses/by-sa/4.0/
+    limitations:
+      en: The nearest measurements to the fjord head in Knight Inlet are located roughly
+        14 km from the end of the fjord. A few bottle samples have no corresponding
+        nutrient concentrations, which may introduce small differences in their derived
+        parameter values from derived values determined within methodology that includes
+        nutrient concentrations.
+      fr: Les mesures les plus proches de la tête du fjord à Knight Inlet sont situées
+        à environ 14 km de l'extrémité du fjord. Quelques échantillons de bouteilles
+        ne présentent aucune concentration de nutriments correspondante, ce qui peut
+        entraîner de légères différences entre leurs valeurs de paramètres dérivées
+        et les valeurs dérivées déterminées selon une méthodologie qui inclut les
+        concentrations de nutriments.
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+platform:
+- description:
+    en: Achiever
+    fr: Achiever
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  id: '1831'
+  instruments: []
+  type: research vessel
+spatial:
+  bbox:
+  - -126.4222459
+  - 50.30312234
+  - -124.403235
+  - 50.97748639
+  description:
+    en: This dataset includes measurements in Bute, Knight, and Toba Inlet.
+  vertical:
+  - 0.0
+  - 624.0
+  vertical_positive: heightPositive
