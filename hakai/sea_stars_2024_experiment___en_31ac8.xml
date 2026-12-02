@@ -1509,7 +1509,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-06-16T21:34:58.348Z</gco:DateTime>
+        <gco:DateTime>2026-12-02T21:50:53.153Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -4063,22 +4063,22 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
       <mri:descriptiveKeywords>
         <mri:MD_Keywords>
           <mri:keyword>
-            <gco:CharacterString>Asteroidea</gco:CharacterString>
+            <gco:CharacterString>Echinodermata</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Dermasterias</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Valvatida</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Dermasterias imbricata</gco:CharacterString>
+            <gco:CharacterString>Asteroidea</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Asteropseidae</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Echinodermata</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
-            <gco:CharacterString>Dermasterias</gco:CharacterString>
+            <gco:CharacterString>Dermasterias imbricata</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Animalia</gco:CharacterString>
@@ -4086,7 +4086,14 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Asteroidea</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Echinodermata</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mri:keyword>
+          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
+            <lan:PT_FreeText>
+              <lan:textGroup>
+                <lan:LocalisedCharacterString locale="#fr">Dermasterias</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4100,7 +4107,7 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Dermasterias imbricata</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Asteroidea</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4114,14 +4121,7 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Echinodermata</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
-          </mri:keyword>
-          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
-            <lan:PT_FreeText>
-              <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Dermasterias</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Dermasterias imbricata</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4194,6 +4194,39 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
           </mco:useLimitation>
         </mco:MD_Constraints>
       </mri:resourceConstraints>
+      <mri:associatedResource>
+        <mri:MD_AssociatedResource>
+          <mri:name>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Paper: Fed or famished: The role of food availability in the physiological and behavioural responses of Dermasterias imbricata to prolonged thermal stress</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Article : Nourri ou affamé : le rôle de la disponibilité alimentaire dans les réponses physiologiques et comportementales de Dermasterias imbricata à un stress thermique prolongé</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:authority>
+                    <cit:CI_Citation>
+                      <cit:title>
+                        <gco:CharacterString>DOI</gco:CharacterString>
+                      </cit:title>
+                    </cit:CI_Citation>
+                  </mcc:authority>
+                  <mcc:code>
+                    <gco:CharacterString>https://doi.org/10.1242/jeb.252683</gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mri:name>
+          <mri:associationType>
+            <mri:DS_AssociationTypeCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#DS_AssociationTypeCode" codeListValue="largerWorkCitation"></mri:DS_AssociationTypeCode>
+          </mri:associationType>
+        </mri:MD_AssociatedResource>
+      </mri:associatedResource>
       <mri:supplementalInformation>
         <gco:CharacterString></gco:CharacterString>
       </mri:supplementalInformation>

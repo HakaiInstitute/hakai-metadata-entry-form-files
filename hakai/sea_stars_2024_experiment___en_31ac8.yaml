@@ -243,7 +243,22 @@ identification:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
-  associated_resources: []
+  associated_resources:
+  - association_type: IsPublishedIn
+    association_type_iso: largerWorkCitation
+    authority: DOI
+    code: https://doi.org/10.1242/jeb.252683
+    title:
+      en: 'Paper: Fed or famished: The role of food availability in the physiological
+        and behavioural responses of Dermasterias imbricata to prolonged thermal stress'
+      fr: 'Article : Nourri ou affamé : le rôle de la disponibilité alimentaire dans
+        les réponses physiologiques et comportementales de Dermasterias imbricata
+        à un stress thermique prolongé'
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
   dates:
     creation: '2024-10-10'
     publication: '2025-05-14'
@@ -277,20 +292,20 @@ identification:
       - Autre
     taxa:
       en:
-      - Asteroidea
-      - Valvatida
-      - Dermasterias imbricata
-      - Asteropseidae
       - Echinodermata
       - Dermasterias
+      - Valvatida
+      - Asteroidea
+      - Asteropseidae
+      - Dermasterias imbricata
       - Animalia
       fr:
-      - Asteroidea
-      - Valvatida
-      - Dermasterias imbricata
-      - Asteropseidae
       - Echinodermata
       - Dermasterias
+      - Valvatida
+      - Asteroidea
+      - Asteropseidae
+      - Dermasterias imbricata
       - Animalia
   progress_code: completed
   project:
@@ -309,7 +324,7 @@ identification:
 metadata:
   dates:
     publication: '2025-05-16'
-    revision: '2026-06-16T21:34:58.348Z'
+    revision: '2026-12-02T21:50:53.153Z'
   identifier: 31ac855d-bf15-42d8-b20d-754638202c66
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/KstJ1LGR2ZbovZiE2SeSKVz4y4E2/-OIMW8OO0buhOm_kHuIz
