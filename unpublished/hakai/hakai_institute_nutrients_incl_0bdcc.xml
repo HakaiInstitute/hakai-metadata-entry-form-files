@@ -674,7 +674,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-02T16:09:59.527Z</gco:DateTime>
+        <gco:DateTime>2026-12-02T16:11:06.239Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -776,6 +776,19 @@
               </cit:dateType>
             </cit:CI_Date>
           </cit:date>
+          <cit:date>
+            <cit:CI_Date>
+              <cit:date>
+                <gco:Date>2026-12-01</gco:Date>
+              </cit:date>
+              <cit:dateType>
+                <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="publication">publication</cit:CI_DateTypeCode>
+              </cit:dateType>
+            </cit:CI_Date>
+          </cit:date>
+          <cit:edition>
+            <gco:CharacterString>1.0</gco:CharacterString>
+          </cit:edition>
           <cit:identifier>
             <mcc:MD_Identifier>
               <mcc:code>
@@ -1291,7 +1304,7 @@
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
         <gco:CharacterString>Nutrients measured from water samples taken throughout the water column, collected using Niskin bottles. Nitrate-Nitrite, Silicate and Phosphate were measured offline. Nutrient samples from all sampling campaigns, including parts of coastal British Columbia, such as Central Coast and Discovery Passage.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Nutriments mesurés à partir d&#39;échantillons d&#39;eau prélevés dans toute la colonne d&#39;eau, collectés à l&#39;aide de bouteilles Niskin. Les nitrates, les nitrites, les silicates et les phosphates ont été mesurés hors ligne. Échantillons de nutriments provenant de toutes les campagnes d&#39;échantillonnage, y compris certaines parties de la côte de la Colombie-Britannique, comme Central Coast et Discovery Passage.</lan:LocalisedCharacterString>
           </lan:textGroup>
         </lan:PT_FreeText>
@@ -1438,13 +1451,13 @@
             <gco:CharacterString>Central Coast</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Discovery passage</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
             <gco:CharacterString>Quadra</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Northern Strait of Georgia</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Discovery Passage</gco:CharacterString>
           </mri:keyword>
           <mri:thesaurusName>
             <cit:CI_Citation>
