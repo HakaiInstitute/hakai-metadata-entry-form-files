@@ -1,0 +1,177 @@
+contact:
+- inCitation: true
+  individual:
+    email: wiley.evans@hakai.org
+    name: Evans, Wiley
+    orcid: https://orcid.org/0000-0002-5450-0903
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - owner
+- inCitation: true
+  individual:
+    name: Michalchuk, Trevor
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - editor
+- inCitation: true
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - publisher
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - owner
+  - distributor
+- inCitation: false
+  organization:
+    city: Vancouver
+    country: Canada
+    name: Tula Foundation
+    ror: https://ror.org/0029jxk29
+    url: https://tula.org
+  roles:
+  - funder
+distribution:
+- description:
+    en: Provisional nutrient data made available on ERDDAP
+    fr: Données nutritionnelles provisoires mises à disposition sur ERDDAP
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  name:
+    en: Provisional nutrients data including Nitrate-Nitrite, Silicate, Phosphate,
+      from all surveys and locations
+    fr: Données provisoires sur les nutriments, y compris les nitrates, les nitrites,
+      les silicates et les phosphates, provenant de toutes les enquêtes et de tous
+      les sites
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://catalogue.hakai.org/erddap/tabledap/HakaiNutrientSampleProvisional.html
+identification:
+  abstract:
+    en: Nutrients measured from water samples taken throughout the water column, collected
+      using Niskin bottles. Nitrate-Nitrite, Silicate and Phosphate were measured
+      offline. This record presents the provisional data from nutrient samples from
+      all sampling campaigns, including parts of coastal British Columbia, such as
+      Central Coast and Discovery Passage. Data have been QC'd and flagged.
+    fr: Nutriments mesurés à partir d'échantillons d'eau prélevés dans toute la colonne
+      d'eau, collectés à l'aide de bouteilles Niskin. Les nitrates, les nitrites,
+      les silicates et les phosphates ont été mesurés hors ligne. Ce dossier présente
+      les données provisoires provenant d'échantillons de nutriments provenant de
+      toutes les campagnes d'échantillonnage, y compris certaines parties de la côte
+      de la Colombie-Britannique, telles que Central Coast et Discovery Passage. Les
+      données ont été soumises à un contrôle qualité et signalées.
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  associated_resources:
+  - association_type: IsSourceOf
+    association_type_iso: dependency
+    authority: DOI
+    code: https://doi.org/10.21966/ccme-vp85
+    title:
+      en: Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout
+        Coastal BC (Research)
+      fr: Nutriments, y compris le nitrate, le nitrite, le silicate et le phosphate,
+        mesurés sur l'ensemble de la côte de la Colombie-Britannique (recherche)
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  dates:
+    creation: '2012-05-17'
+    publication: '2026-12-01'
+  keywords:
+    default:
+      en:
+      - nutrient
+      - Nitrate
+      - Nitrogen
+      - Nitrite
+      - Silicate
+      - Phosphate
+      - Central Coast
+      - Quadra
+      - Northern Strait of Georgia
+      - Discovery Passage
+    eov:
+      en:
+      - nutrients
+      fr:
+      - Nutriments
+  progress_code: tentative
+  project:
+  - Oceanography
+  status: submitted
+  temporal_begin: '2012-05-17T19:00:00.000Z'
+  title:
+    en: Nutrients including Nitrate-Nitrite, Silicate, Phosphate measured throughout
+      Coastal BC (Provisional)
+    fr: Nutriments, y compris le nitrate, le nitrite, le silicate et le phosphate,
+      mesurés sur l'ensemble de la côte de la Colombie-Britannique (provisoire)
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-02T17:59:01.398Z'
+  identifier: de5439d6-96a1-477f-87c7-987421f0dc7f
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/jnK2pbrIzbMBHpSiUOi8XDUeev93/-P7ra_DvpQzwtwYECOL7
+  naming_authority: ca.cioos
+  use_constraints:
+    licence:
+      code: CC-BY-4.0
+      title:
+        en: Creative Commons Attribution 4.0 Attribution
+      url: https://creativecommons.org/licenses/by/4.0
+    limitations:
+      en: This is a provisional dataset that has been QC'd and flagged.
+      fr: Il s'agit d'un ensemble de données provisoire qui a fait l'objet d'un contrôle
+        qualité et d'un indicateur.
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+spatial:
+  polygon: -129.3,51.98 -127.7,51.99 -123.7,50.63 -124.8,49.19 -129.3,51.98
+  vertical:
+  - 0.0
+  - 260.0
+  vertical_positive: heightPositive
