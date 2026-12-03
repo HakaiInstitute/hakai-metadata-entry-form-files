@@ -1,16 +1,5 @@
 contact:
 - inCitation: true
-  organization:
-    address: 1002 Wharf Street
-    city: Campbell River
-    country: Canada
-    email: data@hakai.org
-    name: Hakai Institute
-    ror: https://ror.org/02pry0c91
-    url: https://www.hakai.org/
-  roles:
-  - publisher
-- inCitation: true
   individual:
     email: data@hakai.org
     name: Hakai Geospatial
@@ -23,12 +12,31 @@ contact:
     url: https://www.hakai.org/
   roles:
   - custodian
-  - owner
-  - distributor
   - author
   - pointOfContact
   - principalInvestigator
   - processor
+- inCitation: true
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - publisher
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - owner
+  - distributor
 - inCitation: false
   organization:
     city: Vancouver
@@ -39,23 +47,6 @@ contact:
   roles:
   - funder
 distribution:
-- description:
-    en: Metadata document detailing the ACO data collection in 2022.
-    fr: Document de métadonnées détaillant la collecte de données ACO en 2022.
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
-  name:
-    en: Hakai Institute Google Drive
-    fr: Google Drive de l'Institut Hakai
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
-  url: https://drive.google.com/file/d/1PXT4vVocFi7UZCT8vyMOWjLbY6A0pHdS/view?usp=sharing
 - description:
     en: Webmap detailing the areas of interest (AOI) for each airborne coastal observatory
       survey area.
@@ -158,7 +149,33 @@ identification:
       \ permet de distinguer les différentes espèces de varech.\n\nPour plus d'informations\
       \ sur le post-traitement, l'assurance qualité des données, les logiciels utilisés\
       \ et le résumé des résultats, veuillez contacter data@hakai.org"
-  associated_resources: []
+  associated_resources:
+  - association_type: IsPartOf
+    association_type_iso: largerWorkCitation
+    authority: DOI
+    code: https://doi.org/10.21966/kqzp-f639
+    title:
+      en: Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020-2022),
+        Central Coast, British Columbia, Canada
+      fr: Etendue spatiale du varech de la canopée de surface dérivée de relevés à
+        voilure fixe (2020-2022), Côte centrale, Colombie-Britannique, Canada
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  - association_type: HasMetadata
+    association_type_iso: crossReference
+    authority: URL
+    code: https://drive.google.com/file/d/1PXT4vVocFi7UZCT8vyMOWjLbY6A0pHdS/view?usp=sharing
+    title:
+      en: Metadata document detailing the ACO data collection in 2022.
+      fr: Document de métadonnées détaillant la collecte de données de l'ACO en 2022.
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
   dates:
     creation: '2022-07-29'
     publication: '2022-11-30'
@@ -181,32 +198,32 @@ identification:
       - Composition et couverture de la canopée de macroalgues
     taxa:
       en:
-      - Plantae
-      - Nereocystis luetkeana
-      - Laminariaceae
-      - Tracheophyta
-      - Laminariales
       - Alismatales
-      - Chromista
-      - Macrocystis pyrifera
-      - Ochrophyta
-      - Liliopsida
-      - Phaeophyceae
+      - Nereocystis luetkeana
       - Nereocystis
+      - Ochrophyta
+      - Laminariales
+      - Macrocystis pyrifera
+      - Chromista
+      - Phaeophyceae
+      - Tracheophyta
+      - Liliopsida
+      - Plantae
+      - Laminariaceae
       - Macrocystis
       fr:
-      - Plantae
-      - Nereocystis luetkeana
-      - Laminariaceae
-      - Tracheophyta
-      - Laminariales
       - Alismatales
-      - Chromista
-      - Macrocystis pyrifera
-      - Ochrophyta
-      - Liliopsida
-      - Phaeophyceae
+      - Nereocystis luetkeana
       - Nereocystis
+      - Ochrophyta
+      - Laminariales
+      - Macrocystis pyrifera
+      - Chromista
+      - Phaeophyceae
+      - Tracheophyta
+      - Liliopsida
+      - Plantae
+      - Laminariaceae
       - Macrocystis
   progress_code: completed
   project:
@@ -228,7 +245,7 @@ identification:
 metadata:
   dates:
     publication: '2023-08-24'
-    revision: '2026-11-12T20:44:30.987Z'
+    revision: '2026-12-03T18:10:23.440Z'
   identifier: 5843a289-2c88-4253-bed8-25b5b58b1d79
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/RvRPlFMSsIaBwoGdQIq5BVYfBBa2/-NM17eClIayI651ZLazJ
