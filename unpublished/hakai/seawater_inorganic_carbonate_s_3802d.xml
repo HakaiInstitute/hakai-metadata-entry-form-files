@@ -679,7 +679,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-03T16:02:13.003Z</gco:DateTime>
+        <gco:DateTime>2026-12-03T16:07:42.356Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1234,7 +1234,7 @@
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
         <gco:CharacterString>This dataset contains measured and derived seawater properties of the inorganic carbonate system, and oceanographic seawater properties and nutrient concentrations required for computing the derived parameters, from Bute, Knight, and Toba inlets, collected from June 24 to June 27, 2019. Measured inorganic carbonate system properties include seawater CO2 partial pressure (pCO2, in microatmospheres: uatm) and total inorganic carbon (TCO2, in micromoles per kilogram of seawater: umol kg). Derived inorganic carbonate system properties include total alkalinity (TA, in micromoles per kilogram of seawater: umol kg), pH (on the total hydrogen scale: pH_T), and Calcium Carbonate (CaCO3) saturation states (Omega) for both aragonite and calcite. Inorganic carbon and nutrient properties were determined from bottle samples collected at the surface and up to 11 additional depths at 2 to 10 different stations in each fjord, from Niskin water samplers individually instrumented with an RBR Solo pressure sensor to determine depth. Inorganic carbonate system measurements and derived properties were calculated following Evans et al. 2025 but used the carbonate acid dissociation constant from Waters et al. 2014 to account for low-salinity in some surface samples. Nutrient concentrations include phosphate (PO4) and silicate (SiO2), and were determined as reported in St. Pierre et al. 2021. In situ temperature was measured from Conductivity-Temperature-Depth (CTD) sensor profiles collected within 30 minutes of Niskin water sampling and processed according to manufacturer recommendations or Halverson et al. 2017 for CTDs from Seabird Instruments Inc. and RBR, respectively. This dataset was collected as part of the Hakai Institute’s effort to understand seawater inorganic carbonate system dynamics, with a specific emphasis on ocean acidification and dissolved oxygen dynamics, in fjords of the NE Pacific Ocean.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Cet ensemble de données contient les propriétés de l&#39;eau de mer mesurées et dérivées du système de carbonates inorganiques, ainsi que les propriétés océanographiques de l&#39;eau de mer et les concentrations de nutriments requises pour le calcul des paramètres dérivés, dans les entrées de Bute, Knight et Toba, collectées du 24 au 27 juin 2019. Les propriétés mesurées du système de carbonate inorganique comprennent la pression partielle du CO2 de l&#39;eau de mer (pCO2, en microatmosphères : uatm) et le carbone inorganique total (TCO2, en micromoles par kilogramme d&#39;eau de mer : umol kg). Les propriétés dérivées du système de carbonate inorganique comprennent l&#39;alcalinité totale (TA, en micromoles par kilogramme d&#39;eau de mer : umol kg), le pH (sur l&#39;échelle de l&#39;hydrogène total : pH_T) et les états de saturation du carbonate de calcium (CaCO3) (Omega) pour l&#39;aragonite et la calcite. Les propriétés du carbone inorganique et des nutriments ont été déterminées à partir d&#39;échantillons de bouteilles prélevés à la surface et jusqu&#39;à 11 profondeurs supplémentaires à 2 à 10 stations différentes dans chaque fjord, à partir d&#39;échantillonneurs d&#39;eau Niskin équipés individuellement d&#39;un capteur de pression RBR Solo pour déterminer la profondeur. Les mesures du système de carbonate inorganique et les propriétés dérivées ont été calculées selon Evans et al. 2025, mais ont utilisé la constante de dissociation des acides carbonatés de Waters et al. 2014 pour tenir compte de la faible salinité de certains échantillons de surface. Les concentrations de nutriments comprennent le phosphate (PO4) et le silicate (SiO2), et ont été déterminées comme indiqué dans Saint-Pierre et al. 2021. La température in situ a été mesurée à partir de profils de capteurs de conductivité-température-profondeur (CTD) collectés dans les 30 minutes suivant l&#39;échantillonnage de l&#39;eau par Niskin et traités conformément aux recommandations du fabricant ou Halverson et al. 2017 pour les CTD de Seabird Instruments Inc. et RBR, respectivement. Cet ensemble de données a été collecté dans le cadre des efforts de l&#39;Institut Hakai visant à comprendre la dynamique des systèmes de carbonates inorganiques de l&#39;eau de mer, en mettant l&#39;accent sur l&#39;acidification des océans et la dynamique de l&#39;oxygène dissous, dans les fjords du nord-est de l&#39;océan Pacifique.</lan:LocalisedCharacterString>
           </lan:textGroup>
         </lan:PT_FreeText>
@@ -1575,6 +1575,39 @@
                   </mcc:authority>
                   <mcc:code>
                     <gco:CharacterString>https://doi.org/10.1038/s41598-025-88241-8</gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mri:name>
+          <mri:associationType>
+            <mri:DS_AssociationTypeCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#DS_AssociationTypeCode" codeListValue="crossReference"></mri:DS_AssociationTypeCode>
+          </mri:associationType>
+        </mri:MD_AssociatedResource>
+      </mri:associatedResource>
+      <mri:associatedResource>
+        <mri:MD_AssociatedResource>
+          <mri:name>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Article: Rain-fed streams dilute inorganic nutrients but subsidise organic-matter-associated nutrients in coastal waters of the northeast Pacific Ocean</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Article : Les cours d&#39;eau alimentés par la pluie diluent les nutriments inorganiques mais subventionnent les nutriments associés à la matière organique dans les eaux côtières du nord-est de l&#39;océan Pacifique</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:authority>
+                    <cit:CI_Citation>
+                      <cit:title>
+                        <gco:CharacterString>DOI</gco:CharacterString>
+                      </cit:title>
+                    </cit:CI_Citation>
+                  </mcc:authority>
+                  <mcc:code>
+                    <gco:CharacterString>https://doi.org/10.5194/bg-18-3029-2021</gco:CharacterString>
                   </mcc:code>
                 </mcc:MD_Identifier>
               </cit:identifier>
