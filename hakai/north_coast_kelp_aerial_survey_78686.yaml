@@ -111,81 +111,79 @@ distribution:
   url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/nwg7-fe05
 identification:
   abstract:
-    en: 'Canopy-forming kelps are a critical component of many nearshore marine ecosystems,
-      including those of British Columbia. Kelp forests create highly productive nearshore
-      marine ecosystems which provide significant ecological, cultural and economic
-      services. Unfortunately, kelp forests are highly susceptible to impacts from
-      local, regional and global stressors (e.g. marine heatwaves, changes in herbivory,
-      climate change) with recent observations of large declines in kelp forests at
-      both global and regional scales. This sensitivity to stressors and
-
-      environmental conditions makes them valuable sentinels of change in coastal
-      marine environments. Therefore, monitoring the spatial distribution and extent
-      of kelp forests is critical to understanding their natural variability and drivers
-      of change as well as documenting the outcomes of conservation and management
-      decisions and interventions.
-
-
-      Since 2020, MaPP and the Hakai Institute have partnered to collect remotely
-      sensed imagery on kelp forest distribution and interannual dynamics for the
-      North Pacific Bioregion. This partnership work is governed by the MaPP-Hakai
-      Coordination committee’s Terms of Reference. MaPP is implementing a Regional
-      Kelp Monitoring Project (RKMP) to monitor the extent and condition of kelp forests
-      across all four sub-regions in recognition of kelp’s ecological, cultural and
-      economic importance. One goal of the RKMP is to gain a better understanding
-      of kelp species’ distribution and abundance which relies on procuring high resolution
-      spatial data. In 2025, Hakai collected fixed-wing imagery from the Hakai ACO
-      for the North Coast MaPP subregion in partnership with MaPP RKMP to map the
-      species-level distribution of kelp forests across areas identified as important
-      by each subregion. Surveys conducted by the Hakai ACO are targeted to collect
-      imagery during summer low tides when kelp biomass is at its highest. The high
-      resolution of the aerial cameras permit the discrimination of different kelp
-      species. Hakai Institute has also created a state-of-the-art AI tool which automates
-      the detection of kelp canopy area by species, greatly reducing the time between
-      imagery collection and data products.
-
-
-      For more information on post processing, data quality assurance, software used,
-      and summary of results please contact data@hakai.org'
-    fr: 'Les varech formant la canopée sont un élément essentiel de nombreux écosystèmes
-      marins côtiers, y compris ceux de la Colombie-Britannique. Les forêts de varech
-      créent un milieu marin côtier hautement productif des écosystèmes qui fournissent
-      d''importants services écologiques, culturels et économiques. Malheureusement,
-      les forêts de varech sont très sensibles aux impacts des facteurs de stress
-      locaux, régionaux et mondiaux (par ex. vagues de chaleur marines, modifications
-      de l''herbivorie, changement climatique) avec des observations récentes faisant
-      état d''un déclin important des forêts de varech à l''échelle mondiale et régionale.
-      Cette sensibilité aux facteurs de stress et les conditions environnementales
-      en font de précieuses sentinelles de l''évolution des environnements marins
-      côtiers. Par conséquent, il est essentiel de surveiller la distribution spatiale
-      et l''étendue des forêts de varech pour comprendre leur variabilité naturelle
-      et les moteurs du changement, ainsi que pour documenter les résultats des décisions
-      et interventions en matière de conservation et de gestion.
-
-
-      Depuis 2020, mApp et l''Institut Hakai se sont associés pour collecter des images
-      de télédétection sur la distribution des forêts de varech et la dynamique interannuelle
-      pour la biorégion du Pacifique Nord. Ce le travail en partenariat est régi par
-      le mandat du comité de coordination MAPP-Hakai. Le mApp met en œuvre un projet
-      régional de surveillance du varech (RKMP) pour surveiller l''étendue et l''état
-      des forêts de varech dans les quatre sous-régions, en reconnaissance de l''importance
-      écologique, culturelle et économique du varech. L''un des objectifs du RKMP
-      est de mieux comprendre le varech la distribution et l''abondance des espèces,
-      qui reposent sur l''obtention de données spatiales à haute résolution. En 2025,
-      Hakai a collecté des images à voilure fixe auprès de l''ACO de Hakai pour la
-      carte de la côte nord sous-région en partenariat avec mApp RKMP pour cartographier
-      la répartition par espèce des forêts de varech dans les zones considérées comme
-      importantes par chaque sous-région. Les enquêtes menées par l''ACO de Hakai
-      visent à collecter des images pendant les marées basses estivales, lorsque la
-      biomasse de varech est à son maximum. La haute résolution des caméras aériennes
-      permet de distinguer les différentes espèces de varech. L''Institut Hakai a
-      également créé un outil d''IA de pointe qui automatise la détection de la superficie
-      du couvert végétal de varech par espèce, réduisant ainsi considérablement le
-      temps entre la collecte d''images et les produits de données.
-
-
-      Pour plus d''informations sur le post-traitement, l''assurance qualité des données,
-      les logiciels utilisés et le résumé des résultats, veuillez contacter data@hakai.org'
+    en: "This data package consists of digitized surface canopy extent for two species\
+      \ of canopy forming kelp – giant kelp (Macrocystis pyrifera) and bull kelp (Nereocystis\
+      \ luetkeana) – for several areas on the North Coast of British Columbia, Canada.\
+      \ These data were collected in partnership between Marine Plan Partnership for\
+      \ the North Pacific Coast (MaPP) and the Hakai Institute as part of the MaPP\
+      \ Regional Kelp Monitoring Program (RKMP). \n\nSpatial datasets of kelp canopy\
+      \ were derived from high resolution aerial imagery (10 cm) collected from fixed-wing\
+      \ aerial surveys flown on July 15th and 16th, 2025. The survey regions included\
+      \ (1) Anderson and Rennison Island, (2) the north coast of Prncess Royal Island,\
+      \ (3) the north Coast of South Campana Island. Survey windows for imagery collection\
+      \ were considered based on obtaining imagery during maximum kelp extent and\
+      \ during a low tide cycle therefore survey windows were planned between July\
+      \ through September during tides of less than +2.0 m (mean low low water).\n\
+      \nImagery Capture: Four-band imagery (red-green-blue-near infrared) was collected\
+      \ using two high resolution cameras aboard the Aerial Coastal Observatory (a\
+      \ fixed-wing aircraft). Imagery collection and orthomosaic processing is described\
+      \ in associated reports linked in this record.\nKelp delineation: Surface kelp\
+      \ canopy is represented by polygons which were digitized using the Hakai Institute\
+      \ KelpOMatic AI tool. Datasets were reviewed by a expert analyst for quality\
+      \ analysis/quality control purposes.  \n\nThe data package includes:\n\n- The\
+      \ ACO metadata report (.pdf) which describes the system used to acquire and\
+      \ process imagery. \n- Metadata report (.pdf) which describes how kelp extents\
+      \ were derived.\n- Polygon shapefiles (.shp) of the extent of kelp canopy at\
+      \ each monitoring site by year.\n\nCoordinate system used: NAD1983 UTM Zone\
+      \ 9N\n\nThis data was collected for the purpose of deriving datasets on the\
+      \ distribution of kelp. Data collected as part of the Hakai-MaPP kelp mapping\
+      \ partnership will be co-managed by both groups. Permission to use these data\
+      \ is required by Hakai and the MaPP North Coast member First Nations (Gitga'at,\
+      \ Gitxaała, Haisla, Kitselas, Kitsumkalum, and Metlakatla). Contact Luba Reshitnyk\
+      \ (luba@hakai.org) or data@hakai.org for more information about data access\
+      \ and opportunities to collaborate with the Hakai Institute. Contact Sarah Schroeder\
+      \ (sschroeder@mappocean.org) and North Coast (northcoast_metadata@mappocean.org)\
+      \ for more information about data access to and opportunities to collaborate\
+      \ with MaPP."
+    fr: "Cet ensemble de données comprend l'étendue de la surface numérisée de la\
+      \ canopée de deux espèces de varech formant le couvert végétal, le varech géant\
+      \ (Macrocystis pyrifera) et le varech à tête plate (Nereocystis luetkeana),\
+      \ dans plusieurs zones de la côte nord de la Colombie-Britannique, au Canada.\
+      \ Ces données ont été collectées en partenariat entre le Marine Plan Partnership\
+      \ for the North Pacific Coast (mApp) et l'Institut Hakai dans le cadre du programme\
+      \ régional de surveillance du varech mApp (RKMP). \n\nLes ensembles de données\
+      \ spatiales sur la canopée de varech ont été dérivés d'images aériennes à haute\
+      \ résolution (10 cm) collectées lors de relevés aériens à voilure fixe effectués\
+      \ les 15 et 16 juillet 2025. Les régions étudiées comprenaient (1) les îles\
+      \ Anderson et Rennison, (2) la côte nord de l'île Princess Royal, (3) la côte\
+      \ nord de l'île de Campana du Sud. Les fenêtres d'enquête pour la collecte d'images\
+      \ ont été prises en compte sur la base de l'obtention d'images pendant l'étendue\
+      \ maximale du varech et pendant un cycle de marée basse. Par conséquent, des\
+      \ fenêtres d'enquête ont été prévues entre juillet et septembre, lors de marées\
+      \ inférieures à +2,0 m (basse mer moyenne).\n\nCapture d'images : Des images\
+      \ à quatre bandes (rouge-vert-bleu-proche infrarouge) ont été collectées à l'aide\
+      \ de deux caméras haute résolution à bord de l'Observatoire côtier aérien (un\
+      \ avion à voilure fixe). La collecte d'images et le traitement orthomosaïque\
+      \ sont décrits dans les rapports associés liés à cet enregistrement.\nDélimitation\
+      \ du varech : la surface de la canopée de varech est représentée par des polygones\
+      \ qui ont été numérisés à l'aide de l'outil KelpoMatic AI de l'Institut Hakai.\
+      \ Les ensembles de données ont été examinés par un analyste expert à des fins\
+      \ d'analyse et de contrôle de la qualité. \n\nLe package de données comprend :\n\
+      \n- Le rapport de métadonnées ACO (.pdf) qui décrit le système utilisé pour\
+      \ acquérir et traiter les images. \n- Rapport de métadonnées (.pdf) qui décrit\
+      \ comment l'étendue du varech a été calculée.\n- Fichiers de formes polygonaux\
+      \ (.shp) de l'étendue du couvert végétal de varech sur chaque site de surveillance\
+      \ par année.\n\nSystème de coordonnées utilisé : NAD1983 UTM Zone 9N\n\nCes\
+      \ données ont été collectées dans le but de générer des ensembles de données\
+      \ sur la distribution du varech. Les données collectées dans le cadre du partenariat\
+      \ de cartographie du varech Hakai-mapp seront cogérées par les deux groupes.\
+      \ L'autorisation d'utiliser ces données est requise par Hakai et les Premières\
+      \ Nations membres de Mapp North Coast (Gitga'at, Gitxaała, Haisla, Kitselas,\
+      \ Kitsumkalum et Metlakatla). Contactez Luba Reshitnyk (luba@hakai.org) ou data@hakai.org\
+      \ pour plus d'informations sur l'accès aux données et les opportunités de collaboration\
+      \ avec l'Institut Hakai. Contactez Sarah Schroeder (sschroeder@mappocean.org)\
+      \ et North Coast (northcoast_metadata@mappocean.org) pour plus d'informations\
+      \ sur l'accès aux données et les opportunités de collaboration avec mApp."
     translations:
       fr:
         message: text translated using the Amazon translate service / texte traduit
@@ -277,7 +275,7 @@ identification:
 metadata:
   dates:
     publication: '2025-12-15'
-    revision: '2026-12-03T16:34:03.506Z'
+    revision: '2026-12-03T16:40:06.288Z'
   identifier: 78686602-1aa9-4246-8a24-915471fe4255
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/RvRPlFMSsIaBwoGdQIq5BVYfBBa2/-OeItznXpvEFI_t-jsCl
