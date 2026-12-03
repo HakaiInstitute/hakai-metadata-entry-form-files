@@ -1750,7 +1750,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-10-16T15:51:27.600Z</gco:DateTime>
+        <gco:DateTime>2026-12-03T17:26:38.002Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -4337,13 +4337,7 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
       <mri:descriptiveKeywords>
         <mri:MD_Keywords>
           <mri:keyword>
-            <gco:CharacterString>Forcipulatida</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
-            <gco:CharacterString>Asteroidea</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
-            <gco:CharacterString>Asteropseidae</gco:CharacterString>
+            <gco:CharacterString>Echinodermata</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Asteriidae</gco:CharacterString>
@@ -4352,16 +4346,19 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
             <gco:CharacterString>Dermasterias</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Echinodermata</gco:CharacterString>
+            <gco:CharacterString>Valvatida</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Animalia</gco:CharacterString>
+            <gco:CharacterString>Asteroidea</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Forcipulatida</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Pisaster ochraceus</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Valvatida</gco:CharacterString>
+            <gco:CharacterString>Asteropseidae</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Dermasterias imbricata</gco:CharacterString>
@@ -4369,24 +4366,13 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
           <mri:keyword>
             <gco:CharacterString>Pisaster</gco:CharacterString>
           </mri:keyword>
-          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
-            <lan:PT_FreeText>
-              <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Forcipulatida</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
+          <mri:keyword>
+            <gco:CharacterString>Animalia</gco:CharacterString>
           </mri:keyword>
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Asteroidea</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
-          </mri:keyword>
-          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
-            <lan:PT_FreeText>
-              <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Asteropseidae</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Echinodermata</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4407,14 +4393,21 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Echinodermata</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Valvatida</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Animalia</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Asteroidea</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mri:keyword>
+          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
+            <lan:PT_FreeText>
+              <lan:textGroup>
+                <lan:LocalisedCharacterString locale="#fr">Forcipulatida</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4428,7 +4421,7 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Valvatida</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Asteropseidae</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4443,6 +4436,13 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
             <lan:PT_FreeText>
               <lan:textGroup>
                 <lan:LocalisedCharacterString locale="#fr">Pisaster</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mri:keyword>
+          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
+            <lan:PT_FreeText>
+              <lan:textGroup>
+                <lan:LocalisedCharacterString locale="#fr">Animalia</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -4562,6 +4562,39 @@ Ce paquet de données est accessible gratuitement à tous, conformément aux pri
                   </mcc:authority>
                   <mcc:code>
                     <gco:CharacterString>https://doi.org/10.48321/D1AE4278B4</gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mri:name>
+          <mri:associationType>
+            <mri:DS_AssociationTypeCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#DS_AssociationTypeCode" codeListValue="crossReference"></mri:DS_AssociationTypeCode>
+          </mri:associationType>
+        </mri:MD_AssociatedResource>
+      </mri:associatedResource>
+      <mri:associatedResource>
+        <mri:MD_AssociatedResource>
+          <mri:name>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Zenodo Data Package</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Package de données Zenodo</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:authority>
+                    <cit:CI_Citation>
+                      <cit:title>
+                        <gco:CharacterString>DOI</gco:CharacterString>
+                      </cit:title>
+                    </cit:CI_Citation>
+                  </mcc:authority>
+                  <mcc:code>
+                    <gco:CharacterString>https://doi.org/10.5281/zenodo.24200975</gco:CharacterString>
                   </mcc:code>
                 </mcc:MD_Identifier>
               </cit:identifier>

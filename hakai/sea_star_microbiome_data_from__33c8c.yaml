@@ -323,6 +323,18 @@ identification:
           message: text translated using the Amazon translate service / texte traduit
             à l'aide du service de traduction Amazon
           verified: false
+  - association_type: IsIdenticalTo
+    association_type_iso: crossReference
+    authority: DOI
+    code: https://doi.org/10.5281/zenodo.24200975
+    title:
+      en: Zenodo Data Package
+      fr: Package de données Zenodo
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
   dates:
     creation: '2020-02-09'
     publication: '2026-04-24'
@@ -350,29 +362,29 @@ identification:
       - Biomasse et diversité microbienne
     taxa:
       en:
-      - Forcipulatida
-      - Asteroidea
-      - Asteropseidae
+      - Echinodermata
       - Asteriidae
       - Dermasterias
-      - Echinodermata
-      - Animalia
-      - Pisaster ochraceus
       - Valvatida
+      - Asteroidea
+      - Forcipulatida
+      - Pisaster ochraceus
+      - Asteropseidae
       - Dermasterias imbricata
       - Pisaster
+      - Animalia
       fr:
-      - Forcipulatida
-      - Asteroidea
-      - Asteropseidae
+      - Echinodermata
       - Asteriidae
       - Dermasterias
-      - Echinodermata
-      - Animalia
-      - Pisaster ochraceus
       - Valvatida
+      - Asteroidea
+      - Forcipulatida
+      - Pisaster ochraceus
+      - Asteropseidae
       - Dermasterias imbricata
       - Pisaster
+      - Animalia
   progress_code: completed
   project:
   - Nearshore
@@ -393,7 +405,7 @@ identification:
 metadata:
   dates:
     publication: '2026-04-24'
-    revision: '2026-10-16T15:51:27.600Z'
+    revision: '2026-12-03T17:26:38.002Z'
   identifier: 33c8ce77-0674-4933-a305-01a25d253f70
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/4TvAwNKXC7PkAi0TEZsZbbAzXfi1/-Oo1MBmr8fW1fputdBh6
