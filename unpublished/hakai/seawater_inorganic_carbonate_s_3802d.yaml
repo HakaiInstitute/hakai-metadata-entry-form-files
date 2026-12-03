@@ -117,7 +117,22 @@ identification:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
-  associated_resources: []
+  associated_resources:
+  - association_type: IsSupplementedBy
+    association_type_iso: crossReference
+    authority: DOI
+    code: https://doi.org/10.1038/s41598-025-88241-8
+    title:
+      en: 'Scientific report: Variability in storm season intensity modulates ocean
+        acidification conditions in the northern Strait of Georgia'
+      fr: 'Rapport scientifique : La variabilité de l''intensité de la saison des
+        tempêtes module les conditions d''acidification des océans dans le nord du
+        détroit de Georgia'
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
   dates:
     creation: '2019-06-24'
   edition: '1.0'
@@ -170,9 +185,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-02T22:37:02.155Z'
-  history:
-  - scope: Dataset
+    revision: '2026-12-03T16:02:13.003Z'
   identifier: 3802d5c7-b0db-4792-bed9-af49b0727cce
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/kkyYD3P5m3RzgZcsj1ZVVpkjJ5G3/-P0d2VTZhG21kr1vNV35
