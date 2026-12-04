@@ -1,0 +1,187 @@
+contact:
+- inCitation: true
+  individual:
+    name: Viner, Nick
+    orcid: https://orcid.org/0009-0005-6753-1142
+    position: Geospatial Science
+  organization:
+    address: 1002 Wharf Street
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - owner
+  - custodian
+  - distributor
+distribution:
+- description:
+    en: Report outlining survey platform, data acquisition methods, and output products.
+    fr: Rapport décrivant la plateforme d'enquête, les méthodes d'acquisition de données
+      et les produits de sortie.
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  name:
+    en: Knight Inlet Bathymetric Survey Metadata Report
+    fr: Rapport de métadonnées du levé bathymétrique de Knight Inlet
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://drive.google.com/file/d/1p5WsEEh8WZDPE2lqr98rafZoB55yP-JZ/view?usp=drive_link
+identification:
+  abstract:
+    en: 'In September 2023, the Hakai Geospatial and Nearshore Teams, in partnership
+      with the Mamalilikula First Nations, performed a combined multibeam / ROV survey
+      at the Hoeya Head / Lull Bay area located within Knight Inlet, British Columbia,
+      Canada. The collected data were used to generate a substrate map of the seafloor
+      within the survey area. The data was collected onboard the research vessel Hakai
+      Blue which is equipped with a Reson T-50r multibeam system and Deeptrekker DTX2
+      ROV. All data is processed and maintained by the Hakai Geospatial Technology
+      team.
+
+
+      For more information on post processing, data quality assurance, software used,
+      and summary of results please contact data@hakai.org'
+    fr: 'En septembre 2023, les équipes géospatiales et côtières de Hakai, en partenariat
+      avec les Premières Nations de Mamalilikula, ont effectué un levé combiné multifaisceaux/ROV
+      dans la région de Hoeya Head/Lull Bay située à Knight Inlet, en Colombie-Britannique,
+      au Canada. Les données collectées ont été utilisées pour générer une carte de
+      substrat du fond marin dans la zone d''étude. Les données ont été collectées
+      à bord du navire de recherche Hakai Blue, qui est équipé d''un système multifaisceaux
+      Reson T-50r et d''un ROV Deeptrekker DTX2. Toutes les données sont traitées
+      et conservées par l''équipe de technologie géospatiale de Hakai.
+
+
+      Pour plus d''informations sur le post-traitement, l''assurance qualité des données,
+      les logiciels utilisés et le résumé des résultats, veuillez contacter data@hakai.org'
+  associated_resources: []
+  dates:
+    creation: '2023-09-18'
+  edition: '1.0'
+  identifier: https://doi.org/10.21966/h9x2-t918
+  keywords:
+    default:
+      en:
+      - hydrography
+      - multibeam
+      - geomorphology
+      - hoeya sill
+      - knight inlet
+      - mamalilikula territory
+      - rov
+      - Primnoa
+    eov:
+      en:
+      - other
+      fr:
+      - Autre
+  progress_code: completed
+  project:
+  - Geospatial
+  status: submitted
+  temporal_begin: '2023-09-18T19:00:00.000Z'
+  temporal_end: '2023-09-21T19:00:00.000Z'
+  title:
+    en: Bathymetric Substrate Survey of the Hoeya Sill - 2023
+    fr: Étude bathymétrique du substrat du sol de Hoeya - 2023
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-04T19:42:47.075Z'
+  identifier: c34dba66-59dd-4687-b21a-47f7fd230c72
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/G8LjsjnnPxb5TxWL730BxDTQu532/-NkqAMmoNS0B1lZywwq0
+  naming_authority: ca.cioos
+  use_constraints:
+    licence:
+      code: CC-BY-NC-4.0
+      title:
+        en: 'Creative Commons Attribution 4.0 Attribution-NonCommercial  '
+      url: https://creativecommons.org/licenses/by-nc/4.0/
+    limitations:
+      en: Not to be used for navigational purposes
+      fr: Ne doit pas être utilisé à des fins de navigation
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+platform:
+- description:
+    en: The Hakai Blue is a 7m aluminum research vessel equipped with a Teledyne Reson
+      Seabat T50-R Multibeam Echosounder, with an integrated Applanix INS for the
+      recording of position and orientation data. An AML XChange Sound Velocity Profiler
+      is kept on board for the recording of sound velocity profiles.
+    fr: Le Hakai Blue est un navire de recherche en aluminium de 7 m équipé d'un échosondeur
+      multifaisceaux Teledyne Reson Seabat T50-R, avec un Applanix INS intégré pour
+      l'enregistrement des données de position et d'orientation. Un profileur de vitesse
+      du son AML XChange est conservé à bord pour l'enregistrement des profils de
+      vitesse du son.
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  id: Hakai Blue
+  instruments:
+  - description:
+      en: An echosounder used for generating 3D elevation models of submarine features
+        (ie. ocean floor, river beds, underwater debris, etc.). It can operate at
+        frequencies ranging between 190 - 420kHz
+      fr: Échosondeur utilisé pour générer des modèles d'élévation 3D de caractéristiques
+        sous-marines (par exemple, le fond de l'océan, le lit des rivières, les débris
+        sous-marins, etc.). Il peut fonctionner à des fréquences comprises entre 190
+        et 420 kHz
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    id: T50-R Multibeam Echosounder
+    manufacturer: Teledyne
+    type:
+      en: Multibeam Echosounder
+      fr: Échosondeur multifaisceaux
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    version: T50-R
+  - description:
+      en: The DTX-2 is a portable ROV designed to work at depths up to 300m. It has
+        a grabber arm which can be used for sampling, and a 4k camera for underwater
+        video acquisition.
+    id: DTX-2 ROV
+    manufacturer: DeepTrekker
+    type:
+      en: Remotely Operated Vehicle
+      fr: Véhicule télécommandé
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    version: '2'
+  type: research vessel
+spatial:
+  bbox:
+  - -126.0
+  - 50.66
+  - -125.9
+  - 50.71
+  vertical:
+  - 0.0
+  - 300.0
+  vertical_positive: heightPositive
