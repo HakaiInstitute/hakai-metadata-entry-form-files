@@ -865,7 +865,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-04T16:31:13.954Z</gco:DateTime>
+        <gco:DateTime>2026-12-04T16:37:19.122Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1519,30 +1519,22 @@
         </cit:CI_Citation>
       </mri:citation>
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
-        <gco:CharacterString>This dataset represents the extent of canopy-forming kelp (Nereocystis luetkeana and Macrocytis pyrifera) present at the ocean surface (hereafter referred to as surface canopy-forming kelp) for the year and season the imagery was collected. Canopy-forming kelp (Order Laminariales) are found along the coast of British Columbia. Two species, bull kelp (Nereocystis luetkeana) and giant kelp (Macrocystis pyrifera) are the most common species and are ecologically and biologically important components of nearshore ecosystems. Mapping their distribution is important for understanding the state and health of coastal areas. 
+        <gco:CharacterString>This dataset represents the extent of canopy-forming kelp (Nereocystis luetkeana and Macrocystis pyrifera) present at the ocean surface (hereafter referred to as surface canopy-forming kelp) for the year and season the imagery was collected. Canopy-forming kelp (Order Laminariales) are found along the coast of British Columbia. Two species, bull kelp (Nereocystis luetkeana) and giant kelp (Macrocystis pyrifera) are the most common species and are ecologically and biologically important components of nearshore ecosystems. Mapping their distribution is important for understanding the state and health of coastal areas. 
 
-The WorldView-2 satellite was tasked by the Hakai Institute and imagery collected in the summer of 2014 for the Goose group, McMullin group, Calvert Island, and Stirling Island region. Additional WorldView-2 imagery was acquired via a DigitalGlobe Foundation Grant for the South Calvert region, Simonds Group, Admiral and Tribal Groups region, Spider Island and Cultus Sound region. Imagery from the Stryker Island and Athlone Island region was provided through a collaboration of the Department of Fisheries and Oceans Canada and the Hakai Institute. 
+The World View-2 satellite was tasked by the Hakai Institute and imagery collected in the summer of 2014 for the Goose group, McMullin group, Calvert Island, and Stirling Island region. Additional World View-2 imagery was acquired via a DigitalGlobe Foundation Grant for the South Calvert region, Simonds Group, Admiral and Tribal Groups region, Spider Island and Cultus Sound region. Imagery from the Stryker Island and Athlone Island region was provided through a collaboration of the Department of Fisheries and Oceans Canada and the Hakai Institute. 
 
-Prior to classification, each image region was corrected for atmospheric effects and land areas were masked. A supervised classification (maximum liklihood algorithm) was conducted to classify pixels which represent surface canopy-forming kelp. The results were imported into ArcGIS (10.5.1) and manually edited to remove pixel regions that were misclassified as kelp.
+Prior to classification, each image region was corrected for atmospheric effects and land areas were masked. A supervised classification (maximum likelihood algorithm) was conducted to classify pixels which represent surface canopy-forming kelp. The results were imported into ArcGIS (10.5.1) and manually edited to remove pixel regions that were misclassified as kelp.
 
-The majority of the imagery was collected August 13th, 2014. The image scene centered around the Stryker Island and Athlone Island region was collected July 22nd, 2012. The image scene centered around the South Calvert region was collected June 4th, 2015. 
-
-Contributors: Luba Reshitnyk and Wiebe Nijland
-
-Cite as: Canopy-forming kelps extent derived from WorldView-2 imagery, Central Coast, British Columbia, Canada. Version 1.0. Hakai Institute. Dataset. [access date].)</gco:CharacterString>
+The majority of the imagery was collected August 13th, 2014. The image scene centered around the Stryker Island and Athlone Island region was collected July 22nd, 2012. The image scene centered around the South Calvert region was collected June 4th, 2015.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup>
-            <lan:LocalisedCharacterString locale="#fr">Ce jeu de données représente l&#39;étendue du varech formant un couvert (Nereocystis luetkeana et Macrocytis pyrifera) présent à la surface de l&#39;océan (ci-après dénommé varech formant un couvert de surface) pour l&#39;année et la saison au cours desquelles l&#39;imagerie a été collectée. Le varech formant une canopée (Order Laminariales) se trouve le long de la côte de la Colombie-Britannique. Deux espèces, le varech taureau (Nereocystis luetkeana) et le varech géant (Macrocystis pyrifera) sont les espèces les plus communes et constituent des éléments importants sur les plans écologique et biologique des écosystèmes côtiers. La cartographie de leur distribution est importante pour comprendre l&#39;état et la santé des zones côtières. 
+          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+            <lan:LocalisedCharacterString locale="#fr">Cet ensemble de données représente l&#39;étendue du varech formant la canopée (Nereocystis luetkeana et Macrocystis pyrifera) présent à la surface de l&#39;océan (ci-après dénommé varech formant la canopée de surface) pour l&#39;année et la saison au cours desquelles les images ont été collectées. Le varech formant la canopée (Order Laminariales) se trouve le long de la côte de la Colombie-Britannique. Deux espèces, le varech à tête plate (Nereocystis luetkeana) et le varech géant (Macrocystis pyrifera), sont les espèces les plus communes et constituent des éléments importants sur le plan écologique et biologique des écosystèmes côtiers. Il est important de cartographier leur distribution pour comprendre l&#39;état et la santé des zones côtières. 
 
-Le satellite WorldView-2 a été chargé par l&#39;Institut Hakai et des images ont été collectées à l&#39;été 2014 pour le groupe Goose, le groupe McMullin, l&#39;île Calvert et la région de Stirling Island. D&#39;autres images WorldView-2 ont été acquises grâce à une subvention de la DigitalGlobe Foundation pour la région de South Calvert, Simonds Group, Admiral and Tribal Groups, Spider Island et Cultus Sound. Des images de la région de l&#39;île Stryker et de l&#39;île Athlone ont été fournies grâce à une collaboration du ministère des Pêches et des Océans du Canada et de l&#39;Institut Hakai. 
+Le satellite World View-2 a été chargé par l&#39;Institut Hakai et des images ont été collectées à l&#39;été 2014 pour le groupe Goose, le groupe McMullin, l&#39;île Calvert et la région de l&#39;île Stirling. Des images supplémentaires de World View-2 ont été acquises grâce à une subvention de la DigitalGlobe Foundation pour la région de South Calvert, la région de Simonds Group, la région des groupes Admiral et Tribal, Spider Island et la région de Cultus Sound. Les images de la région des îles Stryker et Athlone ont été fournies grâce à la collaboration du ministère des Pêches et des Océans du Canada et de l&#39;Institut Hakai. 
 
-Avant la classification, chaque région d&#39;image a été corrigée pour les effets atmosphériques et les zones terrestres ont été masquées. Une classification supervisée (algorithme de vraisemblance maximale) a été réalisée pour classer les pixels qui représentent du varech formant un couvert de surface. Les résultats ont été importés dans ArcGIS (10.5.1) et modifiés manuellement pour supprimer les zones de pixels mal classées en tant que varech.
+Avant la classification, chaque région de l&#39;image était corrigée pour tenir compte des effets atmosphériques et les zones terrestres étaient masquées. Une classification supervisée (algorithme de maximum de vraisemblance) a été réalisée pour classer les pixels qui représentent le varech formant la canopée de surface. Les résultats ont été importés dans ArcGIS (10.5.1) et modifiés manuellement pour supprimer les zones de pixels classées à tort comme varech.
 
-La majorité des images ont été collectées le 13 août 2014. La scène d&#39;image centrée autour de la région de l&#39;île Stryker et de l&#39;île Athlone a été collectée le 22 juillet 2012. La scène d&#39;image centrée autour de la région de South Calvert a été collectée le 4 juin 2015. 
-
-Contributeurs : Luba Reshitnyk et Wiebe Nijland
-
-Citer comme suit : Étendue du varech formant la canopée dérivée de l&#39;imagerie WorldView-2, côte centrale, Colombie-Britannique, Canada. La version 1.0. Institut Hakai. Ensemble de données. [date d&#39;accès].)</lan:LocalisedCharacterString>
+La majorité des images ont été collectées le 13 août 2014. La scène d&#39;image centrée sur la région de l&#39;île Stryker et de l&#39;île Athlone a été prise le 22 juillet 2012. La scène d&#39;image centrée sur la région de South Calvert a été collectée le 4 juin 2015.</lan:LocalisedCharacterString>
           </lan:textGroup>
         </lan:PT_FreeText>
       </mri:abstract>
