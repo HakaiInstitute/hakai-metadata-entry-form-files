@@ -93,8 +93,8 @@ identification:
     authority: URL
     code: https://drive.google.com/file/d/1DDJ4sgp1Uxyf3oo4MljCrKmSaPmls2i6/view?usp=sharing
     title:
-      en: Knight Inlet Bathymetry Metadata Report
-      fr: Rapport de métadonnées bathymétriques de Knight Inlet
+      en: Knight Inlet Bathymetry Multibeam Survey
+      fr: Levé bathymétrique multifaisceaux de Knight Inlet
       translations:
         fr:
           message: text translated using the Amazon translate service / texte traduit
@@ -107,6 +107,18 @@ identification:
     title:
       en: Knight Inlet Remotely Operated Vehicle Marine Habitat Survey
       fr: Étude de l'habitat marin par véhicule télécommandé à Knight Inlet
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  - association_type: HasMetadata
+    association_type_iso: crossReference
+    authority: URL
+    code: https://drive.google.com/file/d/1p5WsEEh8WZDPE2lqr98rafZoB55yP-JZ/view?usp=drive_link
+    title:
+      en: Knight Inlet Bathymetric Survey Metadata Report
+      fr: Rapport de métadonnées du levé bathymétrique de Knight Inlet
       translations:
         fr:
           message: text translated using the Amazon translate service / texte traduit
@@ -133,21 +145,21 @@ identification:
       - Autre
     taxa:
       en:
-      - Anthozoa
       - Scleralcyonacea
-      - Primnoidae
       - Cnidaria
+      - Anthozoa
       - Primnoa
-      - Animalia
+      - Primnoidae
       - Primnoa pacifica
+      - Animalia
       fr:
-      - Anthozoa
       - Scleralcyonacea
-      - Primnoidae
       - Cnidaria
+      - Anthozoa
       - Primnoa
-      - Animalia
+      - Primnoidae
       - Primnoa pacifica
+      - Animalia
   progress_code: completed
   project:
   - Geospatial
@@ -165,7 +177,7 @@ identification:
 metadata:
   dates:
     publication: '2026-05-28'
-    revision: '2026-05-28T18:24:31.504Z'
+    revision: '2026-12-04T21:22:14.005Z'
   identifier: 6c34ed6e-5a17-41f2-b83a-cd59d1ce07bd
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/RvRPlFMSsIaBwoGdQIq5BVYfBBa2/-OG7EOynnzSIOU7LPWgs
