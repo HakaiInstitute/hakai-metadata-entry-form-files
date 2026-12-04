@@ -1,13 +1,4 @@
 contact:
-- inCitation: false
-  organization:
-    city: Vancouver
-    country: Canada
-    name: Tula Foundation
-    ror: https://ror.org/0029jxk29
-    url: https://tula.org
-  roles:
-  - funder
 - inCitation: true
   individual:
     email: nick.viner@hakai.org
@@ -26,10 +17,8 @@ contact:
   - author
   - pointOfContact
   - principalInvestigator
+  - custodian
 - inCitation: true
-  individual:
-    email: data@hakai.org
-    position: Geospatial Science
   organization:
     address: 1100 Island Hwy
     city: Campbell River
@@ -53,8 +42,15 @@ contact:
   - custodian
   - owner
   - distributor
-  - pointOfContact
-  - principalInvestigator
+- inCitation: false
+  organization:
+    city: Vancouver
+    country: Canada
+    name: Tula Foundation
+    ror: https://ror.org/0029jxk29
+    url: https://tula.org
+  roles:
+  - funder
 distribution:
 - description:
     en: Online form for requesting access to particular datasets owned by Hakai
@@ -177,7 +173,7 @@ identification:
 metadata:
   dates:
     publication: '2026-05-28'
-    revision: '2026-12-04T21:22:14.005Z'
+    revision: '2026-12-04T21:22:49.165Z'
   identifier: 6c34ed6e-5a17-41f2-b83a-cd59d1ce07bd
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/RvRPlFMSsIaBwoGdQIq5BVYfBBa2/-OG7EOynnzSIOU7LPWgs
