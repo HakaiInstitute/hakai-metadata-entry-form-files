@@ -693,7 +693,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-07T17:48:32.502Z</gco:DateTime>
+        <gco:DateTime>2026-12-07T17:49:28.284Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1944,6 +1944,87 @@ Ces données ont été recueillies dans le cadre d&#39;un partenariat entre le M
       </mrd:transferOptions>
     </mrd:MD_Distribution>
   </mdb:distributionInfo>
+  <mdb:resourceLineage>
+    <mrl:LI_Lineage>
+      <mrl:statement xsi:type="lan:PT_FreeText_PropertyType">
+        <gco:CharacterString>Fixed-wing aerial imagery and manual kelp canopy delineation</gco:CharacterString>
+        <lan:PT_FreeText>
+          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+            <lan:LocalisedCharacterString locale="#fr">Imagerie aérienne à voilure fixe et délimitation manuelle de la canopée de varech</lan:LocalisedCharacterString>
+          </lan:textGroup>
+        </lan:PT_FreeText>
+      </mrl:statement>
+      <mrl:scope>
+        <mcc:MD_Scope>
+          <mcc:level>
+            <mcc:MD_ScopeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#MD_ScopeCode" codeListValue="" />
+          </mcc:level>
+        </mcc:MD_Scope>
+      </mrl:scope>
+      <mrl:processStep>
+        <mrl:LI_ProcessStep>
+          <mrl:description xsi:type="lan:PT_FreeText_PropertyType">
+            <gco:CharacterString>Four-band (red, green, blue, near-infrared) imagery was collected with two PhaseOne iXU-RS1000 cameras aboard the Hakai Airborne Coastal Observatory (Piper Navajo) on 30 July and 27 August 2022, at tides below +2.0 m. Orthomosaics (10 cm) were produced by the Hakai Geospatial team; methods are described in the ACO metadata reports included in the 2020-2022 data package.</gco:CharacterString>
+            <lan:PT_FreeText>
+              <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                <lan:LocalisedCharacterString locale="#fr">Des images à quatre bandes (rouge, vert, bleu, proche infrarouge) ont été acquises avec deux caméras PhaseOne iXU-RS1000 à bord de l&#39;Observatoire côtier aéroporté de Hakai (Piper Navajo) le 30 juillet et le 27 août 2022, à des marées inférieures à +2,0 m. Les orthomosaïques (10 cm) ont été produites par l&#39;équipe géospatiale de Hakai; les méthodes sont décrites dans les rapports de métadonnées de l&#39;ACO inclus dans l&#39;ensemble de données 2020-2022.</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mrl:description>
+          <mrl:reference>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Imagery capture</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Acquisition des images</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:code>
+                    <gco:CharacterString></gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mrl:reference>
+        </mrl:LI_ProcessStep>
+      </mrl:processStep>
+      <mrl:processStep>
+        <mrl:LI_ProcessStep>
+          <mrl:description xsi:type="lan:PT_FreeText_PropertyType">
+            <gco:CharacterString>Surface kelp canopy polygons were digitized from a blue-near-infrared image index of the 2022 orthomosaics. A trained analyst classified the polygons manually to species (Macrocystis pyrifera, Nereocystis luetkeana), and a second analyst reviewed each dataset for quality assurance and control.</gco:CharacterString>
+            <lan:PT_FreeText>
+              <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                <lan:LocalisedCharacterString locale="#fr">Les polygones de canopée de varech de surface ont été numérisés à partir d&#39;un indice d&#39;image bleu-proche infrarouge des orthomosaïques de 2022. Un analyste formé a classé les polygones manuellement par espèce (Macrocystis pyrifera, Nereocystis luetkeana), et un second analyste a révisé chaque ensemble de données à des fins d&#39;assurance et de contrôle de la qualité.</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mrl:description>
+          <mrl:reference>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Kelp delineation</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Délimitation du varech</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:code>
+                    <gco:CharacterString></gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mrl:reference>
+        </mrl:LI_ProcessStep>
+      </mrl:processStep>
+    </mrl:LI_Lineage>
+  </mdb:resourceLineage>
   <mdb:metadataMaintenance>
     <mmi:MD_MaintenanceInformation>
       <mmi:maintenanceAndUpdateFrequency>
