@@ -581,7 +581,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-07T22:40:34.663Z</gco:DateTime>
+        <gco:DateTime>2026-12-07T22:41:02.210Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -666,10 +666,10 @@
       <mri:citation>
         <cit:CI_Citation>
           <cit:title xsi:type="lan:PT_FreeText_PropertyType">
-            <gco:CharacterString>Kelp canopy area time series derived from Planet satellite imagery (3 m) British Columbia, Canada (ongoing)</gco:CharacterString>
+            <gco:CharacterString>Kelp canopy area time series derived from Planet satellite imagery (3 m) British Columbia, Canada</gco:CharacterString>
             <lan:PT_FreeText>
               <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-                <lan:LocalisedCharacterString locale="#fr">Série chronologique de la superficie de la canopée de varech dérivée de l&#39;imagerie satellite Planet (3 m) Colombie-Britannique, Canada (en cours)</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Série chronologique de la superficie de la canopée de varech dérivée de l&#39;imagerie satellite Planet (3 m) Colombie-Britannique, Canada</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </cit:title>
@@ -1472,7 +1472,7 @@ Kelp canopy was classified in each image with the Hakai Institute&#39;s Habitat-
 
 The use of this dataset is subject to the terms of the Planet imagery license which limits the sharing of derivative data products. Contact data@hakai.org and Luba Reshitnyk (luba.reshitnyk@gmail.com) for more information about data access and opportunities to collaborate with the Hakai Institute.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Ces fichiers de données représentent une série chronologique de la superficie de la canopée de varech du varech géant, Macrocystis pyrifera, et du varech taureau, Nereocystis luetkeana, dérivée de l&#39;imagerie satellite PlanetScope SuperDove corrigée du point de vue atmosphérique (réflectance de surface à 8 bandes, résolution de 3 m). La constellation PlanetScope photographie la côte presque quotidiennement, mais le nombre d&#39;images utilisables varie selon les années et les régions en raison de la couverture nuageuse. Des cartes sont produites pour la saison de croissance de juillet à septembre (T3) de chaque année, de 2021 à 2026, pour six régions de la côte de la Colombie-Britannique : Haida Gwaii, la côte nord, la côte centrale, le nord de l&#39;île de Vancouver, la côte ouest de l&#39;île de Vancouver et la mer des Salish.
 
 La canopée de varech a été classée dans chaque image à l&#39;aide de l&#39;outil Habitat-Mapper de l&#39;Institut Hakai (anciennement Kelp-O-Matic). Les résultats des images ont été combinés en trois rasters par région et par année : le nombre d&#39;observations utilisables pour chaque pixel, le nombre d&#39;observations dans lesquelles du varech a été détecté et la fraction des observations avec du varech. Un GeoPackage pour chaque région et chaque année répertorie toutes les images utilisées. 
