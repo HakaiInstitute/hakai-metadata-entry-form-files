@@ -141,15 +141,13 @@ identification:
       \ ou data@hakai.org pour plus d'informations sur l'accès aux données et les\
       \ opportunités de collaboration avec l'Institut Hakai."
   associated_resources:
-  - association_type: References
-    association_type_iso: crossReference
-    authority: DOI
-    code: https://doi.org/10.21966/xc7x-9207
+  - association_type: IsCompiledBy
+    association_type_iso: dependency
+    authority: URL
+    code: https://kelpexplorer.hakai.org/
     title:
-      en: Time series of quarterly kelp canopy extent from Landsat 5, 7, 8, and 9
-        since 1985
-      fr: Séries chronologiques de l'étendue trimestrielle de la canopée de varech
-        à partir de Landsat 5, 7, 8 et 9 depuis 1985
+      en: KelpExplorer
+      fr: Explorateur de varech
       translations:
         fr:
           message: text translated using the Amazon translate service / texte traduit
@@ -218,7 +216,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-07T22:41:02.210Z'
+    revision: '2026-12-07T22:46:55.879Z'
   history:
   - processingStep:
     - description:
