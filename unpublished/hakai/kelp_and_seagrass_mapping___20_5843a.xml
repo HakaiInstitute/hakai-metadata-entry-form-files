@@ -1154,7 +1154,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-07T18:00:14.857Z</gco:DateTime>
+        <gco:DateTime>2026-12-07T18:00:32.722Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -2449,7 +2449,7 @@ Kelp delineation: Surface kelp canopy polygons were digitized from a blue-near-i
 
 These data were collected in partnership between the Marine Plan Partnership for the North Pacific Coast (MaPP) and the Hakai Institute. They are part of the MaPP Regional Kelp Monitoring Program and the Hakai Institute Marine Habitat Mapping Program. Use of this dataset requires permission from both MaPP and the Hakai Institute. The data are distributed through the 2020-2022 data package (https://doi.org/10.21966/kqzp-f639). Contact data@hakai.org (Hakai Institute), and Sarah Schroeder (sschroeder@mappocean.org) or Genevieve Reynolds (greynoldsccira@gmail.com) (MaPP), for information about data access and collaboration.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Cet enregistrement décrit les relevés de 2022 au sein d&#39;une série temporelle plus large, accessible ici : https://doi.org/10.21966/kqzp-f639
 
 Cet ensemble de données comprend l&#39;étendue numérisée de la canopée de surface de deux espèces de varech formant une canopée, le varech géant (Macrocystis pyrifera) et le varech taureau (Nereocystis luetkeana), pour trois régions de la côte centrale de la Colombie-Britannique, Canada, en 2022 : (1) le nord-ouest de l&#39;île Calvert, (2) les groupes Goose et McMullin, et (3) du groupe Simonds à l&#39;île Triquet. La canopée de varech a été cartographiée à partir d&#39;images aériennes à haute résolution (10 cm) acquises par l&#39;Observatoire côtier aéroporté (ACO) de Hakai, un avion à voilure fixe Piper Navajo, le 30 juillet 2022 (nord-ouest de l&#39;île Calvert; groupes Goose et McMullin) et le 27 août 2022 (du groupe Simonds à l&#39;île Triquet). Les relevés ont été planifiés pour coïncider avec l&#39;étendue maximale du varech et effectués à des marées inférieures à +2,0 m.
@@ -2968,36 +2968,6 @@ Ces données ont été recueillies dans le cadre d&#39;un partenariat entre le M
           </mrd:distributorContact>
         </mrd:MD_Distributor>
       </mrd:distributor>
-      <mrd:transferOptions>
-        <mrd:MD_DigitalTransferOptions>
-          <mrd:onLine>
-            <cit:CI_OnlineResource>
-              <cit:linkage>
-                <gco:CharacterString>https://hakai.maps.arcgis.com/home/webmap/viewer.html?webmap=75ee2603aa5a45068c7e3579796c3aab</gco:CharacterString>
-              </cit:linkage>
-              <cit:protocol>
-                <gco:CharacterString>WWW:LINK</gco:CharacterString>
-              </cit:protocol>
-              <cit:name xsi:type="lan:PT_FreeText_PropertyType">
-                <gco:CharacterString>Hakai ACO Survey Coverage Webmap</gco:CharacterString>
-                <lan:PT_FreeText>
-                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-                    <lan:LocalisedCharacterString locale="#fr">Carte Web de couverture de l&#39;enquête Hakai ACO</lan:LocalisedCharacterString>
-                  </lan:textGroup>
-                </lan:PT_FreeText>
-              </cit:name>
-              <cit:description xsi:type="lan:PT_FreeText_PropertyType">
-                <gco:CharacterString>Webmap detailing the areas of interest (AOI) for each airborne coastal observatory survey area.</gco:CharacterString>
-                <lan:PT_FreeText>
-                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-                    <lan:LocalisedCharacterString locale="#fr">Carte Web détaillant les zones d&#39;intérêt (AOI) pour chaque zone d&#39;étude de l&#39;observatoire côtier aéroporté.</lan:LocalisedCharacterString>
-                  </lan:textGroup>
-                </lan:PT_FreeText>
-              </cit:description>
-            </cit:CI_OnlineResource>
-          </mrd:onLine>
-        </mrd:MD_DigitalTransferOptions>
-      </mrd:transferOptions>
       <mrd:transferOptions>
         <mrd:MD_DigitalTransferOptions>
           <mrd:onLine>
