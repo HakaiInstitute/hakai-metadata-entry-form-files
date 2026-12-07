@@ -1,0 +1,95 @@
+abstract: "These data files represent a time series of surface kelp canopy area of\
+  \ giant kelp, Macrocystis pyrifera, and bull kelp, Nereocystis luetkeana, derived\
+  \ from atmospherically corrected PlanetScope SuperDove satellite imagery (8-band\
+  \ surface reflectance, 3 m resolution). The PlanetScope constellation images the\
+  \ coast close to daily, but the number of usable images varies by year and region\
+  \ because of cloud cover. Maps are produced for the July to September (Q3) growing\
+  \ season of each year from 2021-2026 for six regions of the British Columbia coast:\
+  \ Haida Gwaii, North Coast, Central Coast, North Vancouver Island, West Coast Vancouver\
+  \ Island and the Salish Sea.\n\nKelp canopy was classified in each image with the\
+  \ Hakai Institute's Habitat-Mapper tool (formerly Kelp-O-Matic). The image results\
+  \ were combined into three rasters per region and year: the number of usable observations\
+  \ of each pixel, the number of observations in which kelp was detected, and the\
+  \ fraction of observations with kelp. A GeoPackage for each region and year lists\
+  \ every image used. \n\nThe use of this dataset is subject to the terms of the Planet\
+  \ imagery license which limits the sharing of derivative data products. Contact\
+  \ data@hakai.org and Luba Reshitnyk (luba.reshitnyk@gmail.com) for more information\
+  \ about data access and opportunities to collaborate with the Hakai Institute."
+authors:
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  email: taylor.denouden@hakai.org
+  family-names: Denouden
+  given-names: Taylor
+  orcid: https://orcid.org/0000-0003-0457-1022
+  website: https://www.hakai.org/
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  family-names: Guyn
+  given-names: Alex
+  orcid: https://orcid.org/0009-0001-3208-4283
+  website: https://www.hakai.org/
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  email: luba.reshitnyk@hakai.org
+  family-names: Reshitnyk
+  given-names: Luba
+  orcid: https://orcid.org/0000-0003-0282-724X
+  website: https://www.hakai.org/
+cff-version: 1.2.0
+contact:
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  email: luba.reshitnyk@hakai.org
+  family-names: Reshitnyk
+  given-names: Luba
+  orcid: https://orcid.org/0000-0003-0282-724X
+  website: https://www.hakai.org/
+date-released: '2026-12-07'
+identifiers:
+- description: ca.cioos Unique Identifier
+  type: other
+  value: 3c8efc65-f4a8-4089-8f19-f30a72a5b1fe
+- description: Metadata record URL
+  type: url
+  value: https://catalogue.hakai.org/dataset/ca-cioos_3c8efc65-f4a8-4089-8f19-f30a72a5b1fe
+- description: DOI
+  type: doi
+  value: 10.21966/q0p7-n311
+- description: Metadata Form used to generate this record
+  type: url
+  value: https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/owhqxLMKaJdQBPGxgc2FH82HfLp1/-OytrTwbSCroGqI3sF7m
+- description: 'Data Access Request Form: Request access to Hakai Institute data that
+    is not publicly available. While all requests are reviewed, submitting a request
+    does not guarantee access. Some data cannot be shared, or can only be shared in
+    part or under conditions.'
+  type: url
+  value: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/q0p7-n311
+keywords:
+- Chromista
+- Laminariaceae
+- Laminariales
+- Macrocystis
+- Macrocystis pyrifera
+- Nereocystis
+- Nereocystis luetkeana
+- Ochrophyta
+- Phaeophyceae
+- Planet
+- PlanetScope
+- canopy extent
+- kelp forest
+- macroalgalCanopyCoverAndComposition
+- remote sensing
+- satellite
+license-url: https://choosealicense.com/no-permission/
+message: If you use this software, please cite it as below
+title: Kelp canopy area times series derived from Planet satellite imagery (3 m) British
+  Columbia, Canada (ongoing)
+type: dataset
+url: https://catalogue.hakai.org/dataset/ca-cioos_3c8efc65-f4a8-4089-8f19-f30a72a5b1fe
+version: '1.0'

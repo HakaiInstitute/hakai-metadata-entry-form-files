@@ -1,0 +1,405 @@
+contact:
+- inCitation: true
+  individual:
+    email: taylor.denouden@hakai.org
+    name: Denouden, Taylor
+    orcid: https://orcid.org/0000-0003-0457-1022
+    position: Computer Scientist
+  organization:
+    city: Campbell River
+    country: Canada
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - author
+  - processor
+- inCitation: true
+  individual:
+    name: Guyn, Alex
+    orcid: https://orcid.org/0009-0001-3208-4283
+    position: Geospatial analyst
+  organization:
+    city: Campbell River
+    country: Canada
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - processor
+  - contributor
+  - coAuthor
+- inCitation: true
+  individual:
+    email: luba.reshitnyk@hakai.org
+    name: Reshitnyk, Luba
+    orcid: https://orcid.org/0000-0003-0282-724X
+    position: Research Scientist
+  organization:
+    city: Campbell River
+    country: Canada
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - author
+  - custodian
+  - pointOfContact
+- inCitation: false
+  organization:
+    city: Vancouver
+    country: Canada
+    name: Tula Foundation
+    ror: https://ror.org/0029jxk29
+    url: https://tula.org
+  roles:
+  - owner
+  - funder
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - distributor
+  - publisher
+distribution:
+- description:
+    en: Request access to Hakai Institute data that is not publicly available. While
+      all requests are reviewed, submitting a request does not guarantee access. Some
+      data cannot be shared, or can only be shared in part or under conditions.
+    fr: Demandez l'accès aux données de l'Institut Hakai qui ne sont pas accessibles
+      au public. Bien que toutes les demandes soient examinées, le fait de soumettre
+      une demande ne garantit pas l'accès. Certaines données ne peuvent pas être partagées,
+      ou ne peuvent être partagées que partiellement ou sous certaines conditions.
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  name:
+    en: Data Access Request Form
+    fr: Formulaire de demande d'accès aux données
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/q0p7-n311
+identification:
+  abstract:
+    en: "These data files represent a time series of surface kelp canopy area of giant\
+      \ kelp, Macrocystis pyrifera, and bull kelp, Nereocystis luetkeana, derived\
+      \ from atmospherically corrected PlanetScope SuperDove satellite imagery (8-band\
+      \ surface reflectance, 3 m resolution). The PlanetScope constellation images\
+      \ the coast close to daily, but the number of usable images varies by year and\
+      \ region because of cloud cover. Maps are produced for the July to September\
+      \ (Q3) growing season of each year from 2021-2026 for six regions of the British\
+      \ Columbia coast: Haida Gwaii, North Coast, Central Coast, North Vancouver Island,\
+      \ West Coast Vancouver Island and the Salish Sea.\n\nKelp canopy was classified\
+      \ in each image with the Hakai Institute's Habitat-Mapper tool (formerly Kelp-O-Matic).\
+      \ The image results were combined into three rasters per region and year: the\
+      \ number of usable observations of each pixel, the number of observations in\
+      \ which kelp was detected, and the fraction of observations with kelp. A GeoPackage\
+      \ for each region and year lists every image used. \n\nThe use of this dataset\
+      \ is subject to the terms of the Planet imagery license which limits the sharing\
+      \ of derivative data products. Contact data@hakai.org and Luba Reshitnyk (luba.reshitnyk@gmail.com)\
+      \ for more information about data access and opportunities to collaborate with\
+      \ the Hakai Institute."
+    fr: "Ces fichiers de données représentent une série chronologique de la superficie\
+      \ de la canopée de varech du varech géant, Macrocystis pyrifera, et du varech\
+      \ taureau, Nereocystis luetkeana, dérivée de l'imagerie satellite PlanetScope\
+      \ SuperDove corrigée du point de vue atmosphérique (réflectance de surface à\
+      \ 8 bandes, résolution de 3 m). La constellation PlanetScope photographie la\
+      \ côte presque quotidiennement, mais le nombre d'images utilisables varie selon\
+      \ les années et les régions en raison de la couverture nuageuse. Des cartes\
+      \ sont produites pour la saison de croissance de juillet à septembre (T3) de\
+      \ chaque année, de 2021 à 2026, pour six régions de la côte de la Colombie-Britannique :\
+      \ Haida Gwaii, la côte nord, la côte centrale, le nord de l'île de Vancouver,\
+      \ la côte ouest de l'île de Vancouver et la mer des Salish.\n\nLa canopée de\
+      \ varech a été classée dans chaque image à l'aide de l'outil Habitat-Mapper\
+      \ de l'Institut Hakai (anciennement Kelp-O-Matic). Les résultats des images\
+      \ ont été combinés en trois rasters par région et par année : le nombre d'observations\
+      \ utilisables pour chaque pixel, le nombre d'observations dans lesquelles du\
+      \ varech a été détecté et la fraction des observations avec du varech. Un GeoPackage\
+      \ pour chaque région et chaque année répertorie toutes les images utilisées.\
+      \ \n\nL'utilisation de cet ensemble de données est soumise aux termes de la\
+      \ licence d'imagerie Planet. Contactez Luba Reshitnyk (luba.reshitnyk@hakai.org)\
+      \ ou data@hakai.org pour plus d'informations sur l'accès aux données et les\
+      \ opportunités de collaboration avec l'Institut Hakai."
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  associated_resources:
+  - association_type: References
+    association_type_iso: crossReference
+    authority: DOI
+    code: https://doi.org/10.21966/xc7x-9207
+    title:
+      en: Time series of quarterly kelp canopy extent from Landsat 5, 7, 8, and 9
+        since 1985
+      fr: Séries chronologiques de l'étendue trimestrielle de la canopée de varech
+        à partir de Landsat 5, 7, 8 et 9 depuis 1985
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  dates:
+    creation: '2021-07-01'
+  edition: '1.0'
+  identifier: https://doi.org/10.21966/q0p7-n311
+  keywords:
+    default:
+      en:
+      - kelp forest
+      - remote sensing
+      - canopy extent
+      - satellite
+      - Planet
+      - PlanetScope
+      fr:
+      - Macrocystis pyrifera
+      - Nereocystis luetkeana
+      - giant kelp
+      - bull kelp
+      - British Columbia
+      - habitat mapping
+    eov:
+      en:
+      - macroalgalCanopyCoverAndComposition
+      fr:
+      - Composition et couverture de la canopée de macroalgues
+    taxa:
+      en:
+      - Phaeophyceae
+      - Chromista
+      - Ochrophyta
+      - Laminariaceae
+      - Macrocystis
+      - Macrocystis pyrifera
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
+      fr:
+      - Phaeophyceae
+      - Chromista
+      - Ochrophyta
+      - Laminariaceae
+      - Macrocystis
+      - Macrocystis pyrifera
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
+  progress_code: onGoing
+  project:
+  - Geospatial
+  - Nearshore
+  status: submitted
+  temporal_begin: '2021-07-01T19:00:00.000Z'
+  title:
+    en: Kelp canopy area times series derived from Planet satellite imagery (3 m)
+      British Columbia, Canada (ongoing)
+    fr: Série chronologique de la superficie de la canopée de varech dérivée de l'imagerie
+      satellite Planet (3 m) Colombie-Britannique, Canada (en cours)
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-07T18:05:21.501Z'
+  history:
+  - processingStep:
+    - description:
+        en: Each image was aligned to a reference image by enhanced correlation coefficient
+          (ECC) matching before classification. The shift, rotation and correlation
+          for each image are recorded in the provenance GeoPackage.
+        fr: Chaque image a été alignée sur une image de référence par correspondance
+          du coefficient de corrélation amélioré (ECC) avant la classification. Le
+          décalage, la rotation et la corrélation pour chaque image sont enregistrés
+          dans le GeoPackage de provenance.
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+      title:
+        en: Co-registration
+        fr: Co-enregistrement
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+    - authority: DOI
+      code: https://doi.org/10.5281/zenodo.7672166
+      description:
+        en: AI segmentation tool that maps surface kelp canopy in remotely sensed
+          imagery. Version 0.16.0, Planet model.
+        fr: Outil de segmentation basé sur l'IA qui cartographie la canopée de varech
+          de surface à l'aide d'images de télédétection. Version 0.16.0, modèle Planet.
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+      title:
+        en: Habitat-Mapper
+        fr: Habitat-Mapper
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+    - description:
+        en: For each region and year, image results were combined into counts of usable
+          observations and kelp detections per 3 m pixel, and the fraction of observations
+          with kelp. Outputs are Cloud-Optimized GeoTIFFs in NAD83 / BC Albers (EPSG:3005).
+        fr: Pour chaque région et chaque année, les résultats des images ont été combinés
+          en nombres d'observations utilisables et de détections de varech par pixel
+          de 3 m, et en fraction d'observations avec du varech. Les sorties sont des
+          GeoTIFF optimisés pour le cloud dans NAD83/BC Albers (EPSG:3005).
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+      title:
+        en: Seasonal composite
+        fr: Composite saisonnier
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+    scope: Dataset
+    source:
+    - description:
+        en: PlanetScope PSScene 8-band surface reflectance imagery with usable data
+          mask (analytic_8b_sr_udm2), Planet Labs PBC, acquired 1 July to 30 September
+          each year from 2021.
+        fr: Imagerie de réflectance de surface à 8 bandes PlanetScope PSScene avec
+          masque de données utilisable (analytic_8b_sr_udm2), Planet Labs PBC, acquise
+          du 1er juillet au 30 septembre de chaque année à partir de 2021.
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+      title:
+        en: PlanetScope PSScene imagery, Planet Labs PBC
+        fr: Imagerie PlanetScope PSScene, Planet Labs PBC
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+    statement:
+      en: Hakai Institute Habitat-Mapper Tool
+      fr: Outil Habitat-Mapper de l'Institut Hakai
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  identifier: 3c8efc65-f4a8-4089-8f19-f30a72a5b1fe
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/owhqxLMKaJdQBPGxgc2FH82HfLp1/-OytrTwbSCroGqI3sF7m
+  naming_authority: ca.cioos
+  use_constraints:
+    licence:
+      code: None
+      title:
+        en: No License
+        fr: Aucune licence
+      url: https://choosealicense.com/no-permission/
+    limitations:
+      en: These satellite-derived data are estimates of surface kelp canopy area at
+        a 3 m pixel representation (sensor resolution). Kelp beds smaller than a few
+        pixels, and sparse canopy, are often missed. These data do not differentiate
+        between giant kelp (Macrocystis pyrifera) and bull kelp (Nereocystis luetkeana).
+        Only canopy at the water surface is detected, so the area mapped depends on
+        tide and current at the time of each image. The number of usable images changes
+        between years and regions. Pixels with no usable observations (observations
+        = 0) were not mapped and should not be read as having no kelp. Access to the
+        data is subject to the terms of the Planet imagery licence.
+      fr: Ces données dérivées des satellites sont des estimations de la superficie
+        de la canopée de varech à une représentation de 3 m de pixels (résolution
+        du capteur). Les parterres de varech de moins de quelques pixels et la canopée
+        clairsemée passent souvent inaperçus. Ces données ne font pas de différence
+        entre le varech géant (Macrocystis pyrifera) et le varech taureau (Nereocystis
+        luetkeana). Seule la canopée à la surface de l'eau est détectée, de sorte
+        que la zone cartographiée dépend de la marée et du courant au moment de chaque
+        image. Le nombre d'images utilisables varie selon les années et les régions.
+        Les pixels pour lesquels aucune observation n'est utilisable (observations
+        = 0) n'ont pas été cartographiés et ne doivent pas être interprétés comme
+        ne contenant pas de varech. L'accès aux données est soumis aux termes de la
+        licence d'imagerie Planet.
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+platform:
+- description:
+    en: Earth observation CubeSat constellation operated by Planet Labs PBC, collecting
+      8-band imagery at 3 m resolution with near-daily repeat collections (2021-present).
+    fr: Constellation d'observation de la Terre CubeSat exploitée par Planet Labs
+      PBC, collectant des images à 8 bandes à une résolution de 3 m avec des collectes
+      répétées presque quotidiennement (2021-présent).
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  id: PlanetScope SuperDove (PSB.SD)
+  instruments:
+  - id: PlanetScope SuperDove (PSB.SD)
+    manufacturer: Planet Labs PBC
+    type:
+      en: multispectral imager, 8 band
+  type: satellite
+spatial:
+  bbox:
+  - -134.2058
+  - 48.1762
+  - -122.6954
+  - 54.8896
+  description:
+    en: 'Nearshore waters of six regions of the British Columbia coast, Canada: (1)
+      Haida Gwaii, (2) North Coast, (3) Central Coast, (4) North Vancouver Island,
+      (5) West Coast Vancouver Island and (6) the Salish Sea.'
+    fr: 'Les eaux littorales de six régions de la côte de la Colombie-Britannique,
+      au Canada : (1) Haida Gwaii, (2) la côte nord, (3) la côte centrale, (4) le
+      nord de l''île de Vancouver, (5) la côte ouest de l''île de Vancouver et (6)
+      la mer des Salish.'
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  vertical:
+  - 0
+  - 0
+  vertical_epsg:
+    Area: World
+    Code: 5829
+    DataSource: EPSG
+    Deprecated: false
+    Links:
+    - href: https://apps.epsg.org/api/v1/VerticalCoordRefSystem/5829
+      rel: result
+    Name: Instantaneous Water Level height
+    Remarks: Height relative to instantaneous water level uncorrected for tide. Not
+      specific to any location or epoch.
+    RevisionDate: '2012-08-10T00:00:00'
+    Superseded: false
+    Type: vertical
+  vertical_positive: heightPositive
