@@ -693,7 +693,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-07T17:46:57.207Z</gco:DateTime>
+        <gco:DateTime>2026-12-07T17:47:43.552Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -798,7 +798,7 @@
           <cit:date>
             <cit:CI_Date>
               <cit:date>
-                <gco:Date>2022-07-29</gco:Date>
+                <gco:Date>2022-07-30</gco:Date>
               </cit:date>
               <cit:dateType>
                 <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="creation">creation</cit:CI_DateTypeCode>
@@ -1344,20 +1344,26 @@
         </cit:CI_Citation>
       </mri:citation>
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
-        <gco:CharacterString>This record is part of a larger time series that is accessible here: https://doi.org/10.21966/kqzp-f639 
+        <gco:CharacterString>This record describes the 2022 surveys within a larger time series that is accessible here: https://doi.org/10.21966/kqzp-f639
 
-The Airborne Coastal Observatory (ACO) is a collaborative program led by the Hakai Institute along with partners the University of Northern British Columbia. The ACO program offers rapid and accurate aerial observations of both terrestrial and marine ecosystems, from Icefields to Oceans, and applied across multiple scientific disciplines. Data is collected by a Piper Navajo aircraft equipped with an array of integrated Earth imaging systems and technology, including: 1) A Riegl VQ-780 airborne laser scanner; 2. Two PhaseOne iXU-RS 1000 digital medium format cameras; 3. Specim AisaFENIX Imaging Spectrometer; 4. Applanix Inertial Navigation System. All data is processed and maintained by the Hakai Geospatial Technology team. The aircraft is provided and maintained by Kisik Aerial Surveys Inc. (Delta, BC). 
+This dataset consists of digitized surface canopy extent for two species of canopy-forming kelp, giant kelp (Macrocystis pyrifera) and bull kelp (Nereocystis luetkeana), for three regions on the Central Coast of British Columbia, Canada, in 2022: (1) northwest Calvert Island, (2) the Goose and McMullin groups, and (3) the Simonds Group to Triquet Island. Kelp canopy was mapped from high-resolution (10 cm) aerial imagery collected by the Hakai Airborne Coastal Observatory (ACO), a Piper Navajo fixed-wing aircraft, on 30 July 2022 (northwest Calvert Island; Goose and McMullin groups) and 27 August 2022 (Simonds Group to Triquet Island). Surveys were timed for maximum kelp extent and flown at tides below +2.0 m.
 
-The Hakai Institute Marine Habitat Mapping Program is focused on documenting the spatial changes and drivers in coastal marine ecosystems (kelp and eelgrass) at various spatial scales in British Columbia (local, regional and coast-wide). To study regional scale trends we are developing and refining methods for mapping species-specific kelp extent and biomass using high-resolution aerial imagery to inform the long-term collection of kelp distribution in British Columbia. Canopy-forming kelps are a critical component of many nearshore marine ecosystems, including those of British Columbia. The canopy kelps Nereocystis luetkeana (bull kelp) and Macrocystis pyrifera (giant kelp) form complex, three-dimensional habitat that supports a diversity of fish, invertebrates and marine mammals. Canopy kelps are also amongst the most productive primary producers on the planet, serving as an important source of carbon to coastal food webs. Like many other kelp species, canopy-forming kelps show high seasonal and interannual variability as their recruitment, growth and survival are influenced by a number of abiotic (e.g. temperature, salinity, nutrients, light) and biotic (e.g. grazing, intraspecific competition) drivers. As a result, kelp populations are expected to change in response to shifts in underlying environmental conditions associated with climate change. They may also shift in response to changes in the biotic community (e.g. sea otter recovery, sea star wasting disease) or human activities (e.g. sea urchin harvest, kelp harvest). Surveys conducted by the Hakai ACO are targeted to collect imagery during summer low tides when kelp biomass is at its highest. Low tide imagery is also necessary for mapping other nearshore habitats such as eelgrass. The high resolution of the aerial cameras permit the discrimination of different kelp species.
+Imagery capture: Four-band (red, green, blue, near-infrared) imagery was collected with two PhaseOne iXU-RS1000 cameras aboard the ACO. Imagery collection and orthomosaic processing are described in the ACO metadata reports included in the 2020-2022 data package.
 
-For more information on post processing, data quality assurance, software used, and summary of results please contact data@hakai.org</gco:CharacterString>
+Kelp delineation: Surface kelp canopy polygons were digitized from a blue-near-infrared image index. A trained analyst classified the polygons manually, and a second analyst reviewed each dataset for quality assurance and control. Coordinate system: NAD83 UTM Zone 9N.
+
+These data were collected in partnership between the Marine Plan Partnership for the North Pacific Coast (MaPP) and the Hakai Institute. They are part of the MaPP Regional Kelp Monitoring Program and the Hakai Institute Marine Habitat Mapping Program. Use of this dataset requires permission from both MaPP and the Hakai Institute. The data are distributed through the 2020-2022 data package (https://doi.org/10.21966/kqzp-f639). Contact data@hakai.org (Hakai Institute), and Sarah Schroeder (sschroeder@mappocean.org) or Genevieve Reynolds (greynoldsccira@gmail.com) (MaPP), for information about data access and collaboration.</gco:CharacterString>
         <lan:PT_FreeText>
           <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-            <lan:LocalisedCharacterString locale="#fr">L&#39;Observatoire côtier aéroporté (ACO) est un programme collaboratif dirigé par le Hakai Institute et ses partenaires, l&#39;Université du Nord de la Colombie-Britannique. Le programme ACO propose des observations aériennes rapides et précises des écosystèmes terrestres et marins, des champs de glace aux océans, appliquées à de multiples disciplines scientifiques. Les données sont collectées par un avion Piper Navajo équipé d&#39;un ensemble de systèmes et de technologies intégrés d&#39;imagerie de la Terre, notamment : 1) Un scanner laser aéroporté Riegl VQ-780 ; 2. Deux appareils photo numériques de format moyen PhaseOne iXU-RS 1000 ; 3. Spectromètre imageur Specim AISAfenix ; 4. Système de navigation inertielle Applanix. Toutes les données sont traitées et gérées par l&#39;équipe de Hakai Geospatial Technology. L&#39;avion est fourni et entretenu par Kisik Aerial Surveys Inc. (Delta, Colombie-Britannique). 
+            <lan:LocalisedCharacterString locale="#fr">Cet enregistrement décrit les relevés de 2022 au sein d&#39;une série temporelle plus large, accessible ici : https://doi.org/10.21966/kqzp-f639
 
-Le programme de cartographie de l&#39;habitat marin de l&#39;Institut Hakai vise à documenter les changements spatiaux et les moteurs des écosystèmes marins côtiers (varech et zostère) à différentes échelles spatiales en Colombie-Britannique (locale, régionale et côtière). Pour étudier les tendances à l&#39;échelle régionale, nous développons et affinons des méthodes pour cartographier l&#39;étendue et la biomasse du varech spécifiques à chaque espèce à l&#39;aide d&#39;images aériennes à haute résolution afin d&#39;éclairer la collecte à long terme de la distribution du varech en Colombie-Britannique. Les varech formant la canopée sont un élément essentiel de nombreux écosystèmes marins côtiers, y compris ceux de la Colombie-Britannique. Les algues de la canopée Nereocystis luetkeana (varech taureau) et Macrocystis pyrifera (varech géant) forment un habitat tridimensionnel complexe qui abrite une diversité de poissons, d&#39;invertébrés et de mammifères marins. Les varech de la canopée figurent également parmi les producteurs primaires les plus productifs de la planète, car ils constituent une importante source de carbone pour les réseaux trophiques côtiers. Comme de nombreuses autres espèces de varech, les varech formant la canopée présentent une grande variabilité saisonnière et interannuelle, car leur recrutement, leur croissance et leur survie sont influencés par un certain nombre de facteurs abiotiques (par exemple, température, salinité, nutriments, lumière) et biotiques (par exemple, le pâturage, la compétition intraspécifique). Par conséquent, les populations de varech devraient changer en réponse à l&#39;évolution des conditions environnementales sous-jacentes associées au changement climatique. Ils peuvent également évoluer en réponse à des changements dans la communauté biotique (par exemple, rétablissement de la loutre de mer, maladie du dépérissement des étoiles de mer) ou des activités humaines (par exemple, récolte d&#39;oursins, récolte de varech). Les enquêtes menées par l&#39;ACO de Hakai visent à collecter des images pendant les marées basses estivales, lorsque la biomasse de varech est à son maximum. L&#39;imagerie des marées basses est également nécessaire pour cartographier d&#39;autres habitats côtiers tels que la zostère marine. La haute résolution des caméras aériennes permet de distinguer les différentes espèces de varech.
+Cet ensemble de données comprend l&#39;étendue numérisée de la canopée de surface de deux espèces de varech formant une canopée, le varech géant (Macrocystis pyrifera) et le varech taureau (Nereocystis luetkeana), pour trois régions de la côte centrale de la Colombie-Britannique, Canada, en 2022 : (1) le nord-ouest de l&#39;île Calvert, (2) les groupes Goose et McMullin, et (3) du groupe Simonds à l&#39;île Triquet. La canopée de varech a été cartographiée à partir d&#39;images aériennes à haute résolution (10 cm) acquises par l&#39;Observatoire côtier aéroporté (ACO) de Hakai, un avion à voilure fixe Piper Navajo, le 30 juillet 2022 (nord-ouest de l&#39;île Calvert; groupes Goose et McMullin) et le 27 août 2022 (du groupe Simonds à l&#39;île Triquet). Les relevés ont été planifiés pour coïncider avec l&#39;étendue maximale du varech et effectués à des marées inférieures à +2,0 m.
 
-Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité des données, les logiciels utilisés et le résumé des résultats, veuillez contacter data@hakai.org</lan:LocalisedCharacterString>
+Acquisition des images : Des images à quatre bandes (rouge, vert, bleu, proche infrarouge) ont été acquises avec deux caméras PhaseOne iXU-RS1000 à bord de l&#39;ACO. L&#39;acquisition des images et le traitement des orthomosaïques sont décrits dans les rapports de métadonnées de l&#39;ACO inclus dans l&#39;ensemble de données 2020-2022.
+
+Délimitation du varech : Les polygones de canopée de varech de surface ont été numérisés à partir d&#39;un indice d&#39;image bleu-proche infrarouge. Un analyste formé a classé les polygones manuellement, et un second analyste a révisé chaque ensemble de données à des fins d&#39;assurance et de contrôle de la qualité. Système de coordonnées : NAD83 UTM zone 9N.
+
+Ces données ont été recueillies dans le cadre d&#39;un partenariat entre le Marine Plan Partnership for the North Pacific Coast (MaPP) et l&#39;Institut Hakai. Elles font partie du programme régional de suivi du varech du MaPP et du programme de cartographie de l&#39;habitat marin de l&#39;Institut Hakai. L&#39;utilisation de cet ensemble de données nécessite l&#39;autorisation du MaPP et de l&#39;Institut Hakai. Les données sont distribuées par l&#39;intermédiaire de l&#39;ensemble de données 2020-2022 (https://doi.org/10.21966/kqzp-f639). Pour toute information sur l&#39;accès aux données et les possibilités de collaboration, communiquez avec data@hakai.org (Institut Hakai) et avec Sarah Schroeder (sschroeder@mappocean.org) ou Genevieve Reynolds (greynoldsccira@gmail.com) (MaPP).</lan:LocalisedCharacterString>
           </lan:textGroup>
         </lan:PT_FreeText>
       </mri:abstract>
@@ -1464,8 +1470,8 @@ Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité de
             <gex:EX_TemporalExtent>
               <gex:extent>
                 <gml:TimePeriod gml:id="time_period">
-                  <gml:beginPosition>2022-07-29T19:00:00.000Z</gml:beginPosition>
-                  <gml:endPosition>2022-08-26T19:00:00.000Z</gml:endPosition>
+                  <gml:beginPosition>2022-07-30T19:00:00.000Z</gml:beginPosition>
+                  <gml:endPosition>2022-08-27T19:00:00.000Z</gml:endPosition>
                 </gml:TimePeriod>
               </gex:extent>
             </gex:EX_TemporalExtent>
@@ -1515,9 +1521,6 @@ Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité de
             <gco:CharacterString>Kelp</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>seagrass</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
             <gco:CharacterString>imagery</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
@@ -1525,6 +1528,24 @@ Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité de
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Hakai</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Macrocystis pyrifera</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Nereocystis luetkeana</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Calvert Island</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Central Coast</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>British Columbia</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>MaPP</gco:CharacterString>
           </mri:keyword>
           <mri:thesaurusName>
             <cit:CI_Citation>
@@ -1538,17 +1559,7 @@ Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité de
       <mri:descriptiveKeywords>
         <mri:MD_Keywords>
           <mri:keyword>
-            <gco:CharacterString>seagrassCoverAndComposition</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
             <gco:CharacterString>macroalgalCanopyCoverAndComposition</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
-            <lan:PT_FreeText>
-              <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Composition et couverture des herbiers marins</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
           </mri:keyword>
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
