@@ -1,0 +1,473 @@
+contact:
+- inCitation: true
+  individual:
+    email: luba.reshitnyk@hakai.org
+    name: Reshitnyk, Luba
+    orcid: https://orcid.org/0000-0003-0282-724X
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - principalInvestigator
+  - processor
+  - custodian
+  - author
+- inCitation: true
+  individual:
+    email: keith.holmes@hakai.org
+    name: Holmes, Keith
+    orcid: https://orcid.org/0000-0001-8796-8222
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - processor
+  - contributor
+  - pointOfContact
+  - coAuthor
+- inCitation: true
+  individual:
+    email: taylor.denouden@hakai.org
+    name: Denouden, Taylor
+    orcid: https://orcid.org/0000-0003-0457-1022
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - coAuthor
+  - processor
+  - contributor
+- inCitation: true
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - publisher
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - distributor
+  - owner
+- inCitation: false
+  organization:
+    city: Vancouver
+    country: Canada
+    name: Tula Foundation
+    ror: https://ror.org/0029jxk29
+    url: https://tula.org
+  roles:
+  - funder
+  - owner
+distribution:
+- description:
+    en: Use the form to request the spatial data
+    fr: Utilisez le formulaire pour demander les données spatiales
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  name:
+    en: Online Data Request Form
+    fr: Formulaire de demande de données en ligne
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/wsyk-cx29
+identification:
+  abstract:
+    en: 'This data package consists of digitized surface canopy extent of bull kelp
+      (Nereocystis luetkeana) for three regions in the North Vancouver Island region
+      of British Columbia, Canada. These data were collected in partnership between
+      the Marine Plan Partnership for the North Pacific Coast (MaPP) and the Hakai
+      Institute as part of the MaPP Regional Kelp Monitoring Program (RKMP). Spatial
+      datasets of kelp canopy were derived from high resolution aerial imagery (10
+      cm) collected from fixed-wing aerial surveys flown on July 25th and 26th, 2020.
+      The survey regions included (1) Blenkinsop Bay/Salmon River (flown July 25th,
+      2020), (2) Hanson and Pearce Islands (flown July 26th, 2020) and (3) Village
+      Island (flown July 26th, 2020). Survey windows for imagery collection were considered
+      based on obtaining imagery during maximum kelp extent and during a low tide
+      cycle therefore survey windows were planned between July through September during
+      tides of less than +2.0 m (mean low low water).
+
+
+      Imagery Capture: Four-band imagery (red-green-blue-near infrared) was collected
+      using two high resolution cameras aboard the Hakai Institute Aerial Coastal
+      Observatory (a fixed-wing aircraft). Imagery resolution is 10 cm.
+
+
+      Kelp delineation: Surface kelp canopy (species-level) is represented by polygons
+      which were digitized using the Hakai Institute Habitat-Mapper AI tool (formerly
+      Kelp-O-Matic; https://habitat-mapper.readthedocs.io/en/latest/). Datasets were
+      reviewed by an expert analyst for quality analysis/quality control purposes.
+      All kelp canopy mapped at these three regions in 2020 was bull kelp.
+
+
+      The data package includes:
+
+
+      - Polygon shapefiles (.shp) of the extent of kelp canopy at each survey region,
+      in one zip file (ACO_Kelp_2020_VancouverIsland.zip).
+
+      - A metadata report (PDF) describing the survey regions, methods, kelp canopy
+      area and data dictionary.
+
+      - The Hakai Airborne Coastal Observatory project report (PDF) for the 2020 MaPP
+      kelp monitoring flights, which includes North Vancouver Island project 20_3020.
+
+
+      Coordinate system used: NAD83(CSRS) UTM Zone 9N
+
+
+      The same program surveyed other North Vancouver Island regions in 2024; see
+      the associated record "Spatial extent of surface canopy kelp derived from fixed-wing
+      surveys (2024), North Vancouver Island, British Columbia, Canada" (https://doi.org/10.21966/ntdg-e790).
+
+
+      This data package is a component of the MaPP Regional Kelp Monitoring Program
+      (RKMP) whose goals (among many) are to monitor the extent and condition of kelp
+      forests across all four sub-regions in recognition of kelp''s ecological, cultural
+      and economic importance.
+
+
+      The use of this dataset requires permission from both MaPP and the Hakai Institute.
+      Please communicate and/or collaborate with Hakai and MaPP if you are considering
+      using this dataset for manuscripts or other forms of reporting. Contact Luba
+      Reshitnyk (luba@hakai.org) or data@hakai.org for more information about data
+      access and opportunities to collaborate with the Hakai Institute. Contact Sarah
+      Schroeder (sschroeder@mappocean.org) and Mairead Norton (maireadnorton54@gmail.com)
+      for more information about data access to and opportunities to collaborate with
+      MaPP.'
+    fr: 'Cet ensemble de données comprend l''étendue numérisée de la canopée de surface
+      du varech à tête plate (Nereocystis luetkeana) dans trois régions du nord de
+      l''île de Vancouver, en Colombie-Britannique, au Canada. Ces données ont été
+      collectées en partenariat entre le Marine Plan Partnership for the North Pacific
+      Coast (MaPP) et l''Institut Hakai dans le cadre du programme régional de surveillance
+      du varech de MaPP (RKMP). Les ensembles de données spatiales sur la canopée
+      de varech ont été dérivés d''images aériennes à haute résolution (10 cm) collectées
+      lors de relevés aériens à voilure fixe effectués les 25 et 26 juillet 2020.
+      Les régions étudiées comprenaient (1) la baie Blenkinsop et la rivière Salmon
+      (relevé le 25 juillet 2020), (2) les îles Hanson et Pearce (relevé le 26 juillet
+      2020) et (3) l''île Village (relevé le 26 juillet 2020). Les fenêtres de relevé
+      ont été choisies de façon à obtenir des images pendant l''étendue maximale du
+      varech et pendant un cycle de marée basse; elles ont donc été prévues entre
+      juillet et septembre, lors de marées inférieures à +2,0 m (basse mer inférieure
+      moyenne).
+
+
+      Capture d''images : Des images à quatre bandes (rouge-vert-bleu-proche infrarouge)
+      ont été collectées à l''aide de deux caméras haute résolution à bord de l''observatoire
+      côtier aéroporté de l''Institut Hakai (un avion à voilure fixe). La résolution
+      de l''imagerie est de 10 cm.
+
+
+      Délimitation du varech : La canopée de surface du varech (au niveau de l''espèce)
+      est représentée par des polygones numérisés à l''aide de l''outil d''IA Habitat-Mapper
+      de l''Institut Hakai (anciennement Kelp-O-Matic; https://habitat-mapper.readthedocs.io/en/latest/).
+      Les ensembles de données ont été examinés par un analyste expert à des fins
+      d''assurance et de contrôle de la qualité. Toute la canopée de varech cartographiée
+      dans ces trois régions en 2020 était du varech à tête plate.
+
+
+      Le paquet de données comprend :
+
+
+      - Des fichiers de formes polygonaux (.shp) de l''étendue de la canopée de varech
+      pour chaque région étudiée, regroupés dans un fichier zip (ACO_Kelp_2020_VancouverIsland.zip).
+
+      - Un rapport de métadonnées (PDF) décrivant les régions étudiées, les méthodes,
+      la superficie de la canopée de varech et le dictionnaire de données.
+
+      - Une carte de couverture (PNG) des zones de relevé et de la canopée de varech
+      cartographiée.
+
+      - Le rapport de projet de l''observatoire côtier aéroporté de l''Institut Hakai
+      (PDF) pour les relevés de surveillance du varech de MaPP de 2020, qui comprend
+      le projet 20_3020 du nord de l''île de Vancouver.
+
+
+      Système de coordonnées utilisé : NAD83(SCRS) UTM zone 9N
+
+
+      Le même programme a effectué des relevés dans d''autres régions du nord de l''île
+      de Vancouver en 2024; voir l''enregistrement associé « Spatial extent of surface
+      canopy kelp derived from fixed-wing surveys (2024), North Vancouver Island,
+      British Columbia, Canada » (https://doi.org/10.21966/ntdg-e790).
+
+
+      Ce paquet de données fait partie du programme régional de surveillance du varech
+      (RKMP) de MaPP, dont les objectifs (parmi d''autres) sont de surveiller l''étendue
+      et l''état des forêts de varech dans les quatre sous-régions, en reconnaissance
+      de l''importance écologique, culturelle et économique du varech.
+
+
+      L''utilisation de cet ensemble de données nécessite l''autorisation de MaPP
+      et de l''Institut Hakai. Veuillez communiquer et/ou collaborer avec Hakai et
+      MaPP si vous envisagez d''utiliser cet ensemble de données pour des manuscrits
+      ou d''autres formes de rapports. Communiquez avec Luba Reshitnyk (luba@hakai.org)
+      ou data@hakai.org pour en savoir plus sur l''accès aux données et les possibilités
+      de collaboration avec l''Institut Hakai. Communiquez avec Sarah Schroeder (sschroeder@mappocean.org)
+      et Mairead Norton (maireadnorton54@gmail.com) pour en savoir plus sur l''accès
+      aux données et les possibilités de collaboration avec MaPP.'
+  associated_resources:
+  - association_type: IsContinuedBy
+    association_type_iso: series
+    authority: DOI
+    code: https://doi.org/10.21966/ntdg-e790
+    title:
+      en: Spatial extent of surface canopy kelp derived from fixed-wing surveys (2024),
+        North Vancouver Island, British Columbia, Canada
+      fr: Etendue spatiale du varech de surface du couvert végétal dérivée de relevés
+        à voilure fixe (2024), île de North Vancouver, Colombie-Britannique, Canada
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  dates:
+    creation: '2020-07-25'
+  edition: '1.0'
+  identifier: https://doi.org/10.21966/wsyk-cx29
+  keywords:
+    default:
+      en:
+      - Nereocystis luetkeana
+      - air photos
+      - kelp forest
+      - bull kelp
+      - habitat mapping
+      - North Vancouver Island
+      fr:
+      - habitats important
+      - caractérisation des habitats
+      - nord de l'île de Vancouver
+    eov:
+      en:
+      - macroalgalCanopyCoverAndComposition
+      fr:
+      - Composition et couverture de la canopée de macroalgues
+    taxa:
+      en:
+      - Phaeophyceae
+      - Chromista
+      - Ochrophyta
+      - Laminariaceae
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
+      fr:
+      - Phaeophyceae
+      - Chromista
+      - Ochrophyta
+      - Laminariaceae
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
+  progress_code: completed
+  project:
+  - Airborne Coastal Observatory
+  - Geospatial
+  - Nearshore
+  status: submitted
+  temporal_begin: '2020-07-25T19:00:00.000Z'
+  temporal_end: '2020-07-26T19:00:00.000Z'
+  title:
+    en: Spatial extent of surface canopy kelp derived from fixed-wing surveys (2020),
+      North Vancouver Island, British Columbia, Canada
+    fr: Étendue spatiale du varech de la canopée de surface dérivée de relevés à voilure
+      fixe (2020), nord de l'île de Vancouver, Colombie-Britannique, Canada
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-08T22:50:09.385Z'
+  history:
+  - processingStep:
+    - authority: DOI
+      code: https://doi.org/10.5281/zenodo.8323070
+      description:
+        en: AI Segmentation Tool that automates surface kelp canopy in remotely sensed
+          high resolution imagery
+        fr: Outil de segmentation basé sur l'IA qui automatise la canopée de varech
+          de surface dans des images haute résolution détectées à distance
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+      title:
+        en: Habitat-Mapper (formerly Kelp-O-Matic)
+        fr: Habitat-Mapper (anciennement Kelp-O-Matic)
+        translations:
+          fr:
+            message: text translated using the Amazon translate service / texte traduit
+              à l'aide du service de traduction Amazon
+            verified: false
+    scope: Dataset
+    statement:
+      en: Hakai Institute Habitat-Mapper Tool (formerly Kelp-O-Matic)
+      fr: Outil Habitat-Mapper de l'Institut Hakai (anciennement Kelp-O-Matic)
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+  identifier: 9fef8b49-7e30-4d79-802c-2a965a8f953d
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/owhqxLMKaJdQBPGxgc2FH82HfLp1/-P8LkEaMhRSRXQIJ0bA4
+  naming_authority: ca.cioos
+  use_constraints:
+    licence:
+      code: None
+      title:
+        en: No License
+        fr: Aucune licence
+      url: https://choosealicense.com/no-permission/
+    limitations:
+      en: Access to this data requires permission from MaPP and Hakai partners. Please
+        see information provided in the abstract.
+      fr: L'accès à ces données nécessite l'autorisation des partenaires de mApp et
+        Hakai. Veuillez consulter les informations fournies dans le résumé.
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+platform:
+- description:
+    en: 'Airborne Coastal Observatory - Piper Navajo - CG-XHK.
+
+      The Airborne Coastal Observatory (ACO) is a collaborative initiative led by
+      the Hakai Institute in partnership with the University of Northern British Columbia
+      and Kisik Aerial Surveying. It delivers rapid, precise aerial observations of
+      coastal ecosystems—from Icefields to Oceans. A Kisik Aerial Piper Navajo aircraft,
+      equipped with advanced integrated Earth imaging sensors, collects highly visual
+      and accurate data. The aircraft is operated and maintained by Kisik Aerial Surveys
+      in Delta, BC.'
+    fr: 'Observatoire côtier aéroporté - Piper Navajo - CG-XHK.
+
+      L''observatoire côtier aéroporté (ACO) est une initiative collaborative dirigée
+      par l''Institut Hakai en partenariat avec l''Université du Nord de la Colombie-Britannique
+      et Kisik Aerial Surveying. Il fournit des observations aériennes rapides et
+      précises des écosystèmes côtiers, des champs de glace aux océans. Un avion Kisik
+      Aerial Piper Navajo, équipé de capteurs intégrés avancés d''imagerie de la Terre,
+      collecte des données très visuelles et précises. L''avion est exploité et entretenu
+      par Kisik Aerial Surveys à Delta, en Colombie-Britannique.'
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  id: Piper Navajo CG-XHK
+  instruments:
+  - description:
+      en: 'Aerial cameras: two fully integrated Phaseone Industrial iXU-RS1000 medium
+        format cameras, resolution: 100MP, lens: 50mm f/4.0 Rodenstock.'
+      fr: 'Caméras aériennes : deux caméras de format moyen Phaseone Industrial iXU-RS1000
+        entièrement intégrées, résolution : 100 MP, objectif : 50 mm f/4.0 Rodenstock.'
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    id: Aerial cameras iXU-RS1000
+    instrumentID: Aerial cameras iXU-RS1000
+    manufacturer: Phaseone Industrial
+    type:
+      en: medium format cameras
+      fr: appareils photo de format moyen
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    version: iXU-RS1000
+  - description:
+      en: Laser scanner used to measure the earth’s surface topography and vegetation
+      fr: Scanner laser utilisé pour mesurer la topographie et la végétation de la
+        surface de la Terre
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    id: Laser sensor LMS-Q 780
+    instrumentID: Laser sensor LMS-Q 780
+    manufacturer: Riegl
+    platform: Airborne Coastal Observatory – Hakai Institute
+    type:
+      en: Laser scanner
+      fr: Scanneur laser
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+    version: LMS-Q 780 long-range airborne laser scanner
+  type: research aeroplane
+spatial:
+  bbox:
+  - -126.9
+  - 50.38
+  - -125.9
+  - 50.64
+  description:
+    en: Survey regions included (1) Blenkinsop Bay/Salmon River, (2) Hanson and Pearce
+      Islands and (3) Village Island, located in the North Vancouver Island region
+      of British Columbia, Canada.
+    fr: Les régions étudiées comprenaient (1) la baie Blenkinsop et la rivière Salmon,
+      (2) les îles Hanson et Pearce et (3) l'île Village, situées dans la région du
+      nord de l'île de Vancouver, en Colombie-Britannique, au Canada.
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  descriptionIdentifier: 0144ea82-22bc-4cc2-b276-34df9dd8c3ac
+  vertical:
+  - 0
+  - 0
+  vertical_epsg:
+    Area: World
+    Code: 5829
+    DataSource: EPSG
+    Deprecated: false
+    Links:
+    - href: https://apps.epsg.org/api/v1/VerticalCoordRefSystem/5829
+      rel: result
+    Name: Instantaneous Water Level height
+    Remarks: Height relative to instantaneous water level uncorrected for tide. Not
+      specific to any location or epoch.
+    RevisionDate: '2012-08-10T00:00:00'
+    Superseded: false
+    Type: vertical
+  vertical_positive: heightPositive
