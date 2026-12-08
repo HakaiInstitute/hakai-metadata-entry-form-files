@@ -105,7 +105,7 @@ identification:
   abstract:
     en: "This data package consists of digitized surface canopy extent for two species\
       \ of canopy-forming kelp – giant kelp (Macrocystis pyrifera) and bull kelp (Nereocystis\
-      \ luetkeana) – for two regions on the North Vancouver Island region of British\
+      \ luetkeana) – for four regions on the North Vancouver Island region of British\
       \ Columbia, Canada. These data were collected in partnership between Marine\
       \ Plan Partnership for the North Pacific Coast (MaPP) and the Hakai Institute\
       \ as part of the MaPP Regional Kelp Monitoring Program (RKMP). Spatial datasets\
@@ -181,11 +181,6 @@ identification:
       \ avec l'Institut Hakai. Contactez Sarah Schroeder (sschroeder@mappocean.org)\
       \ et Mairead Norton (maireadnorton54@gmail.com) pour plus d'informations sur\
       \ l'accès aux données et les opportunités de collaboration avec mApp."
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
   associated_resources:
   - association_type: IsMetadataFor
     association_type_iso: crossReference
@@ -243,31 +238,31 @@ identification:
       - Composition et couverture de la canopée de macroalgues
     taxa:
       en:
-      - Nereocystis luetkeana
-      - Nereocystis
-      - Ochrophyta
-      - Laminariales
-      - Macrocystis pyrifera
-      - Chromista
       - Phaeophyceae
+      - Chromista
+      - Ochrophyta
       - Laminariaceae
       - Macrocystis
+      - Macrocystis pyrifera
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
       fr:
-      - Nereocystis luetkeana
-      - Nereocystis
-      - Ochrophyta
-      - Laminariales
-      - Macrocystis pyrifera
-      - Chromista
       - Phaeophyceae
+      - Chromista
+      - Ochrophyta
       - Laminariaceae
       - Macrocystis
+      - Macrocystis pyrifera
+      - Nereocystis luetkeana
+      - Laminariales
+      - Nereocystis
   progress_code: completed
   project:
   - Airborne Coastal Observatory
   - Geospatial
   - Nearshore
-  status: published
+  status: submitted
   temporal_begin: '2024-09-20T19:00:00.000Z'
   temporal_end: '2024-09-20T19:00:00.000Z'
   title:
@@ -283,7 +278,7 @@ identification:
 metadata:
   dates:
     publication: '2026-12-03'
-    revision: '2026-12-03T16:50:12.341Z'
+    revision: '2026-12-08T17:39:57.413Z'
   history:
   - processingStep:
     - authority: DOI
