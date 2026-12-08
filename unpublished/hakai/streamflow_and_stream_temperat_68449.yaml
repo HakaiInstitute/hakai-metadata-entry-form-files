@@ -1,0 +1,246 @@
+contact:
+- inCitation: true
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - owner
+  - distributor
+  - funder
+  - pointOfContact
+  - publisher
+- inCitation: true
+  individual:
+    name: Tsuruta, Kai
+    orcid: https://orcid.org/0000-0002-5535-4223
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Giesbrecht, Ian
+    orcid: https://orcid.org/0000-0001-7013-4766
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Moore, R.D.
+    orcid: https://orcid.org/0000-0003-2869-7543
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Haughton, Emily
+    orcid: https://orcid.org/0009-0002-5756-1805
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Becu, Mariella
+    orcid: https://orcid.org/0000-0003-0446-6812
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Doyle-Yamaguchi, Emily
+    orcid: https://orcid.org/0000-0001-5445-8779
+  roles:
+  - author
+- inCitation: true
+  individual:
+    name: Brenner, Jordan
+  roles:
+  - author
+distribution:
+- description:
+    en: github repo
+  name:
+    en: coastal-bc-streamflow-streamtemp github repo
+    fr: dépôt github coastal-bc-streamflow-streamtemp
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  url: https://github.com/HakaiInstitute/coastal-bc-streamflow-streamtemp
+identification:
+  abstract:
+    en: 'This record contains the computer code and a small set of model results from
+      two studies of streamflow and stream temperature in coastal rainforest watersheds
+      in British Columbia, in the territories of the Nanwakolas Council member Nations.
+      It is a workflow for producing data rather than a set of field measurements.
+      The code reproduces the models and results described in the associated publications.
+
+
+      The first study developed a method for estimating daily streamflow in watersheds
+      without stream gauges. A hydrological model (Raven) was calibrated against Water
+      Survey of Canada gauges in gauged watersheds and against snow survey observations.
+      Daily weather inputs were built from regional weather stations (Environment
+      and Climate Change Canada, BC Hydro, and BC Ministry of Forests) combined with
+      ClimateNA climate monthlies.
+
+
+      The second study projected changes in streamflow and stream temperature across
+      59 watersheds under future climate change. A stream temperature model (air2stream)
+      was calibrated against Hakai Institute stream temperature loggers deployed through
+      the Nanwakolas 50 Watersheds Project ([2024–2025]). The model was then driven
+      with ClimateNA general circulation model projections under moderate (SSP2-4.5)
+      and high (SSP5-8.5) emissions scenarios, through [2100].
+
+
+      Included results are the calibrated streamflow model runs for the gauged watersheds,
+      and the calibrated stream temperature model parameters with simulated daily
+      stream temperature for each monitoring site. Other outputs can be regenerated
+      by running the code. The stream temperature observations and monitoring-site
+      locations are not included and are available on request.
+
+
+      These data are meant to support watershed management, fisheries and salmon habitat
+      planning, and climate adaptation in the region. They do this by estimating streamflow
+      and stream temperature by showing how they may change in the future.
+
+
+      Code: MIT License. Hakai Institute data: CC BY 4.0 (credit Hakai Institute and
+      Nanwakolas Council).'
+    fr: 'Ce dossier contient le code informatique et un petit ensemble de résultats
+      de modèles issus de deux études sur le débit et la température des cours d''eau
+      dans les bassins versants de la forêt tropicale côtière de la Colombie-Britannique,
+      sur les territoires des nations membres du Conseil de Nanwakolas. Il s''agit
+      d''un flux de travail permettant de produire des données plutôt que d''un ensemble
+      de mesures sur le terrain. Le code reproduit les modèles et les résultats décrits
+      dans les publications associées.
+
+
+      La première étude a mis au point une méthode pour estimer le débit quotidien
+      dans les bassins versants sans manomètres. Un modèle hydrologique (Raven) a
+      été étalonné par rapport aux jauges du Relevé hydrologique du Canada dans les
+      bassins hydrographiques jaugés et par rapport aux observations des relevés de
+      neige. Les données météorologiques quotidiennes ont été recueillies à partir
+      de stations météorologiques régionales (Environnement et Changement climatique
+      Canada, BC Hydro et ministère des Forêts de la Colombie-Britannique) combinées
+      aux bulletins climatiques mensuels ClimaTena.
+
+
+      La deuxième étude prévoyait des changements du débit et de la température des
+      cours d''eau dans 59 bassins versants en raison des changements climatiques
+      futurs. Un modèle de température des cours d''eau (air2stream) a été étalonné
+      par rapport aux enregistreurs de température des cours d''eau de l''Institut
+      Hakai déployés dans le cadre du projet Nanwakolas 50 Watersheds ([2024-2025]).
+      Le modèle a ensuite été piloté à l''aide des projections du modèle de circulation
+      générale ClimaTena selon des scénarios d''émissions modérées (SSP2-4.5) et élevées
+      (SSP5-8.5), jusqu''en [2100].
+
+
+      Les résultats inclus sont les modèles de débit calibrés exécutés pour les bassins
+      hydrographiques jaugés et les paramètres du modèle de température des cours
+      d''eau calibrés avec une température quotidienne simulée pour chaque site de
+      surveillance. Les autres sorties peuvent être régénérées en exécutant le code.
+      Les observations de la température du cours d''eau et l''emplacement des sites
+      de surveillance ne sont pas incluses et sont disponibles sur demande.
+
+
+      Ces données sont destinées à soutenir la gestion des bassins versants, la planification
+      de l''habitat des pêches et du saumon, ainsi que l''adaptation au climat dans
+      la région. Pour ce faire, ils estiment le débit et la température des cours
+      d''eau en montrant comment ils pourraient changer à l''avenir.
+
+
+      Code : licence MIT. Données de l''Institut Hakai : CC BY 4.0 (crédit Institut
+      Hakai et Conseil de Nanwakolas).'
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+  associated_resources: []
+  dates:
+    creation: '1978-10-01'
+  edition: '1.1'
+  keywords:
+    default:
+      en:
+      - climate change
+      - water temperature
+      - Hydrology
+      - watershed
+      fr:
+      - changement climatique
+      - aide à la décision
+      - caractérisation des habitats
+      - température de l'eau
+      - bassin versant
+    eov:
+      en:
+      - other
+      fr:
+      - Autre
+  progress_code: completed
+  project:
+  - Watersheds
+  - Geospatial
+  status: submitted
+  temporal_begin: '1978-10-01T19:00:00.000Z'
+  temporal_end: '2099-12-31T19:00:00.000Z'
+  title:
+    en: Streamflow and Stream Temperature Modelling for Coastal BC Watersheds
+    fr: Modélisation du débit et de la température des cours d'eau pour les bassins
+      versants côtiers de la Colombie-Britannique
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
+metadata:
+  dates:
+    revision: '2026-12-08T22:58:02.452Z'
+  identifier: 684490e6-a27e-4c48-940a-2227a32ed111
+  language: en
+  maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/d1S4yJcSqLcoaE7LMgIAfeM5leE3/-OyecfQSLPgz7C2njR9R
+  naming_authority: ca.cioos
+  scope: software
+  use_constraints:
+    licence:
+      code: CC-BY-4.0
+      title:
+        en: Creative Commons Attribution 4.0 Attribution
+      url: https://creativecommons.org/licenses/by/4.0
+    limitations:
+      en: Observed stream temperature data and site metadata are held in a separate
+        access-controlled Hakai dataset
+      fr: Les données de température des cours d'eau observées et les métadonnées
+        du site sont conservées dans un ensemble de données Hakai à accès contrôlé
+        distinct
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
+spatial:
+  descriptionIdentifier: 3c217056-87b0-44e2-bd4f-db6bd6b3b547
+  polygon: -126.8813,50.6724 -126.3073,50.7804 -126.1233,50.7665 -125.6729,50.7595
+    -125.6317,50.9053 -125.5082,50.9486 -125.2692,50.9036 -125.1896,50.723 -125.2281,50.6081
+    -125.3516,50.4946 -125.0331,50.3422 -124.9781,50.2597 -124.8601,50.1401 -124.915,50.0361
+    -124.7186,49.6681 -124.5772,49.5645 -124.352,49.379 -124.5936,49.1423 -125.2774,49.2249
+    -125.8651,49.4898 -126.3155,49.7834 -127.2229,50.1379 -126.8813,50.6724
+  vertical:
+  - 0
+  - 0
+  vertical_epsg:
+    Area: World
+    Code: 5829
+    DataSource: EPSG
+    Deprecated: false
+    Links:
+    - href: https://apps.epsg.org/api/v1/VerticalCoordRefSystem/5829
+      rel: result
+    Name: Instantaneous Water Level height
+    Remarks: Height relative to instantaneous water level uncorrected for tide. Not
+      specific to any location or epoch.
+    RevisionDate: '2012-08-10T00:00:00'
+    Superseded: false
+    Type: vertical
+  vertical_positive: heightPositive
