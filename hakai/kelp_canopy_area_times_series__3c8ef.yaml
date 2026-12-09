@@ -78,22 +78,24 @@ contact:
   - publisher
 distribution:
 - description:
-    en: Planet (beta) data visualized on KelpExplorer.
-    fr: Données planétaires (bêta) visualisées sur KelpExplorer.
+    en: Form to submit a request for restricted data. Please be advised that submitting
+      a request does not guarantee access.
+    fr: Formulaire pour soumettre une demande de données restreintes. Veuillez noter
+      que le fait de soumettre une demande ne garantit pas l'accès.
     translations:
       fr:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
   name:
-    en: KelpExplorer
-    fr: Explorateur de varech
+    en: Data Access Request Form
+    fr: Formulaire de demande d'accès aux données
     translations:
       fr:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
-  url: https://kelpexplorer.hakai.org/
+  url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/q0p7-n311
 identification:
   abstract:
     en: "These data files represent a time series of surface kelp canopy area of giant\
@@ -135,11 +137,6 @@ identification:
       \ licence d'imagerie Planet. Contactez Luba Reshitnyk (luba.reshitnyk@hakai.org)\
       \ ou data@hakai.org pour plus d'informations sur l'accès aux données et les\
       \ opportunités de collaboration avec l'Institut Hakai."
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
   associated_resources:
   - association_type: IsCompiledBy
     association_type_iso: dependency
@@ -218,7 +215,7 @@ identification:
 metadata:
   dates:
     publication: '2026-12-09'
-    revision: '2026-12-09T17:41:29.578Z'
+    revision: '2026-12-09T17:43:15.370Z'
   history:
   - processingStep:
     - description:
