@@ -1,20 +1,5 @@
 contact:
 - inCitation: true
-  organization:
-    city: Campbell River
-    country: Canada
-    email: data@hakai.org
-    name: Hakai Institute
-    ror: https://ror.org/02pry0c91
-    url: https://www.hakai.org/
-  roles:
-  - custodian
-  - owner
-  - distributor
-  - funder
-  - pointOfContact
-  - publisher
-- inCitation: true
   individual:
     name: Tsuruta, Kai
     orcid: https://orcid.org/0000-0002-5535-4223
@@ -55,6 +40,29 @@ contact:
     name: Brenner, Jordan
   roles:
   - author
+- inCitation: true
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - publisher
+- inCitation: false
+  organization:
+    city: Campbell River
+    country: Canada
+    email: data@hakai.org
+    name: Hakai Institute
+    ror: https://ror.org/02pry0c91
+    url: https://www.hakai.org/
+  roles:
+  - custodian
+  - owner
+  - distributor
+  - pointOfContact
 distribution:
 - description:
     en: github repo
@@ -151,11 +159,6 @@ identification:
 
       Code : licence MIT. Données de l''Institut Hakai : CC BY 4.0 (crédit Institut
       Hakai et Conseil de Nanwakolas).'
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
   associated_resources: []
   dates:
     creation: '1978-10-01'
@@ -197,7 +200,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-09T17:14:14.681Z'
+    revision: '2026-12-09T17:15:06.082Z'
   identifier: 684490e6-a27e-4c48-940a-2227a32ed111
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/d1S4yJcSqLcoaE7LMgIAfeM5leE3/-OyecfQSLPgz7C2njR9R
