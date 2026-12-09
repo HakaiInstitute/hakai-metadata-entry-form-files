@@ -78,27 +78,22 @@ contact:
   - publisher
 distribution:
 - description:
-    en: Request access to Hakai Institute data that is not publicly available. While
-      all requests are reviewed, submitting a request does not guarantee access. Some
-      data cannot be shared, or can only be shared in part or under conditions.
-    fr: Demandez l'accès aux données de l'Institut Hakai qui ne sont pas accessibles
-      au public. Bien que toutes les demandes soient examinées, le fait de soumettre
-      une demande ne garantit pas l'accès. Certaines données ne peuvent pas être partagées,
-      ou ne peuvent être partagées que partiellement ou sous certaines conditions.
+    en: Planet (beta) data visualized on KelpExplorer.
+    fr: Données planétaires (bêta) visualisées sur KelpExplorer.
     translations:
       fr:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
   name:
-    en: Data Access Request Form
-    fr: Formulaire de demande d'accès aux données
+    en: KelpExplorer
+    fr: Explorateur de varech
     translations:
       fr:
         message: text translated using the Amazon translate service / texte traduit
           à l'aide du service de traduction Amazon
         verified: false
-  url: https://hecate.hakai.org/auth/access-request.php?ref=https://doi.org/10.21966/q0p7-n311
+  url: https://kelpexplorer.hakai.org/
 identification:
   abstract:
     en: "These data files represent a time series of surface kelp canopy area of giant\
@@ -140,19 +135,7 @@ identification:
       \ licence d'imagerie Planet. Contactez Luba Reshitnyk (luba.reshitnyk@hakai.org)\
       \ ou data@hakai.org pour plus d'informations sur l'accès aux données et les\
       \ opportunités de collaboration avec l'Institut Hakai."
-  associated_resources:
-  - association_type: IsCompiledBy
-    association_type_iso: dependency
-    authority: URL
-    code: https://kelpexplorer.hakai.org/
-    title:
-      en: KelpExplorer
-      fr: Explorateur de varech
-      translations:
-        fr:
-          message: text translated using the Amazon translate service / texte traduit
-            à l'aide du service de traduction Amazon
-          verified: false
+  associated_resources: []
   dates:
     creation: '2021-07-01'
   edition: '1.0'
@@ -216,7 +199,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-07T22:50:25.839Z'
+    revision: '2026-12-09T15:43:42.409Z'
   history:
   - processingStep:
     - description:
