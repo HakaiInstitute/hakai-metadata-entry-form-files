@@ -707,7 +707,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-06-23T15:51:36.150Z</gco:DateTime>
+        <gco:DateTime>2026-12-09T16:08:23.263Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1807,7 +1807,7 @@ People involved with dataset processing, analysis and/or submission: Luba Reshit
 
 Recommended citation: Reshitnyk, L., Timmer, B., Guyn, A., &amp; Baum, J. (2024). Spatial extent of surface canopy kelp (Nereocystis luetkeana) derived from fixed-wing surveys (2023), Denman Island to south Quadra Island, British Columbia, Canada (v1.0). https://doi.org/10.21966/fmw1-8w35</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Cet ensemble de données consiste en un ensemble de données spatiales sur l&#39;étendue numérisée de la canopée de surface du varech à tête plate (Nereocystis luetkeana) dans la mer des Salish du Nord, sur la côte de la Colombie-Britannique, au Canada. Ces données ont été recueillies en partenariat avec Brian Timmer, doctorant à l&#39;Université de Victoria (Victoria, Colombie-Britannique) dans le cadre de son projet de recherche doctorale portant sur les changements historiques survenus dans les communautés d&#39;algues du nord du détroit de Géorgie et dans le cadre du programme de cartographie de l&#39;habitat de l&#39;Institut Hakai, qui comprend des observations à long terme de l&#39;étendue du varech de la canopée.
 Les ensembles de données spatiales sur la canopée de varech ont été dérivés d&#39;images aériennes à haute résolution (10 cm) collectées lors de relevés aériens à voilure fixe effectués en 2023. Les images ont été recueillies le 3 juillet 2023 à une hauteur de marée comprise entre 0,6 et 2,4 m avec des trajectoires de vol effectuées du nord au sud dans la zone d&#39;intérêt. La fenêtre d&#39;enquête était basée sur l&#39;obtention d&#39;images pendant l&#39;étendue maximale du varech et pendant un cycle de marée basse.
 Capture d&#39;images : L&#39;imagerie à quatre bandes (RGB-NIR) a été collectée à l&#39;aide de deux caméras haute résolution à bord de l&#39;Observatoire côtier aérien (un avion à voilure fixe). La collecte d&#39;images et le traitement orthomosaïque sont décrits dans les rapports associés liés à cet enregistrement.
@@ -2042,13 +2042,13 @@ Référence recommandée : Reshitnyk, L., Timmer, B., Guyn, A. et Baum, J. (202
       <mri:descriptiveKeywords>
         <mri:MD_Keywords>
           <mri:keyword>
-            <gco:CharacterString>Laminariales</gco:CharacterString>
+            <gco:CharacterString>Phaeophyceae</gco:CharacterString>
+          </mri:keyword>
+          <mri:keyword>
+            <gco:CharacterString>Chromista</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Ochrophyta</gco:CharacterString>
-          </mri:keyword>
-          <mri:keyword>
-            <gco:CharacterString>Phaeophyceae</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
             <gco:CharacterString>Laminariaceae</gco:CharacterString>
@@ -2057,15 +2057,22 @@ Référence recommandée : Reshitnyk, L., Timmer, B., Guyn, A. et Baum, J. (202
             <gco:CharacterString>Nereocystis luetkeana</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Nereocystis</gco:CharacterString>
+            <gco:CharacterString>Laminariales</gco:CharacterString>
           </mri:keyword>
           <mri:keyword>
-            <gco:CharacterString>Chromista</gco:CharacterString>
+            <gco:CharacterString>Nereocystis</gco:CharacterString>
           </mri:keyword>
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Laminariales</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Phaeophyceae</lan:LocalisedCharacterString>
+              </lan:textGroup>
+            </lan:PT_FreeText>
+          </mri:keyword>
+          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
+            <lan:PT_FreeText>
+              <lan:textGroup>
+                <lan:LocalisedCharacterString locale="#fr">Chromista</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -2073,13 +2080,6 @@ Référence recommandée : Reshitnyk, L., Timmer, B., Guyn, A. et Baum, J. (202
             <lan:PT_FreeText>
               <lan:textGroup>
                 <lan:LocalisedCharacterString locale="#fr">Ochrophyta</lan:LocalisedCharacterString>
-              </lan:textGroup>
-            </lan:PT_FreeText>
-          </mri:keyword>
-          <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
-            <lan:PT_FreeText>
-              <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Phaeophyceae</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -2100,14 +2100,14 @@ Référence recommandée : Reshitnyk, L., Timmer, B., Guyn, A. et Baum, J. (202
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Nereocystis</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Laminariales</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
           <mri:keyword xsi:type="lan:PT_FreeText_PropertyType">
             <lan:PT_FreeText>
               <lan:textGroup>
-                <lan:LocalisedCharacterString locale="#fr">Chromista</lan:LocalisedCharacterString>
+                <lan:LocalisedCharacterString locale="#fr">Nereocystis</lan:LocalisedCharacterString>
               </lan:textGroup>
             </lan:PT_FreeText>
           </mri:keyword>
@@ -2191,12 +2191,12 @@ Référence recommandée : Reshitnyk, L., Timmer, B., Guyn, A. et Baum, J. (202
                   <mcc:authority>
                     <cit:CI_Citation>
                       <cit:title>
-                        <gco:CharacterString>DOI</gco:CharacterString>
+                        <gco:CharacterString>URL</gco:CharacterString>
                       </cit:title>
                     </cit:CI_Citation>
                   </mcc:authority>
                   <mcc:code>
-                    <gco:CharacterString>https://doi.org/10.48321/D18S8D</gco:CharacterString>
+                    <gco:CharacterString>https://drive.google.com/file/d/1MU9-7bIEaKUnevgz_mRYdTDm7j653khG/view?usp=drive_link</gco:CharacterString>
                   </mcc:code>
                 </mcc:MD_Identifier>
               </cit:identifier>
