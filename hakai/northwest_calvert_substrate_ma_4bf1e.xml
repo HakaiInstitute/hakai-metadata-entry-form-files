@@ -389,7 +389,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-10T17:12:40.985Z</gco:DateTime>
+        <gco:DateTime>2026-12-10T17:12:57.657Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1072,7 +1072,7 @@ The purpose of this project was to generate a seafloor substrate model of the no
 
 Data collection by Hakai Institute. Field dates:  June 6th, 2018 – August 12th 2018</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Ce jeu de données comprend une surface de substrat de fond marin d&#39;une résolution classée de 1 m couvrant la partie nord-ouest de l&#39;île Calvert, en Colombie-Britannique, au Canada.
 
 Les données bathymétriques initiales et rétrodiffusées ont été recueillies à l&#39;aide d&#39;un multifaisceau Teledyne Reson Seabat T50-R. 
@@ -1436,8 +1436,13 @@ Collecte de données par le Hakai Institute. Dates de terrain : du 6 juin 2018 
                   </lan:textGroup>
                 </lan:PT_FreeText>
               </cit:name>
-              <cit:description>
+              <cit:description xsi:type="lan:PT_FreeText_PropertyType">
                 <gco:CharacterString>Hakai&#39;s AGOL Instance is the platform for Access and online use of this dataset / reference layer *** EDIT ACCORDINGLY ***</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">L&#39;instance AGOL de Hakai est la plate-forme d&#39;accès et d&#39;utilisation en ligne de cet ensemble de données/couche de référence *** MODIFIER EN CONSÉQUENCE ***</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
               </cit:description>
             </cit:CI_OnlineResource>
           </mrd:onLine>
@@ -1461,8 +1466,13 @@ Collecte de données par le Hakai Institute. Dates de terrain : du 6 juin 2018 
                   </lan:textGroup>
                 </lan:PT_FreeText>
               </cit:name>
-              <cit:description>
+              <cit:description xsi:type="lan:PT_FreeText_PropertyType">
                 <gco:CharacterString>Google drive methodology and metadata folder</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Méthodologie Google Drive et dossier de métadonnées</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
               </cit:description>
             </cit:CI_OnlineResource>
           </mrd:onLine>
