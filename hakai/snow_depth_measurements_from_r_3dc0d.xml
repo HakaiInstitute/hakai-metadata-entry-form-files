@@ -853,7 +853,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-06-16T22:57:53.374Z</gco:DateTime>
+        <gco:DateTime>2026-12-10T19:21:04.009Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1421,7 +1421,7 @@ When imagery is captured with optimal lighting conditions (few or no clouds, bri
 
 Floyd, B., McInnes, W., Holmes, K., Cebulski, A., Dickinson, T., Butler, S., Heathfield, D. and Menounos, B. (2019). Application of UAVs to measure snowpack using structure from motion analysis over varying terrain and vegetation in Coastal British Columbia. [access date].</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Ce jeu de données se compose de cartes raster d&#39;épaisseur de neige de 10 cm de résolution spatiale du mont. Cain BC, collectée en 2018. Le jeu de données inclut également des points de validation de l&#39;épaisseur de Les données raster et les nuages de points sont disponibles sur demande.
 
 Nous utilisons des drones Phantom 3 et 4 pour cartographier l&#39;épaisseur de la neige sur 4 sites du mont. Cain, C.-B. Les images sont traitées avec Pix4D et LasTools pour créer des cartes d&#39;épaisseur de neige. Les sites ont été cartographiés en hiver, au printemps et en été.
@@ -1750,8 +1750,13 @@ Floyd, B., McInnes, W., Holmes, K., Cebulski, A., Dickinson, T., Butler, S., Hea
               <cit:protocol>
                 <gco:CharacterString>WWW:LINK</gco:CharacterString>
               </cit:protocol>
-              <cit:name>
+              <cit:name xsi:type="lan:PT_FreeText_PropertyType">
                 <gco:CharacterString>Hakai Institute Google Drive</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Institut Hakai sur Google Drive</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
               </cit:name>
               <cit:description xsi:type="lan:PT_FreeText_PropertyType">
                 <gco:CharacterString>Hakai Data Packages - Mount Cain Snow Data - Metadata Report</gco:CharacterString>
