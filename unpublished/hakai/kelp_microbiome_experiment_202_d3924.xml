@@ -1344,7 +1344,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-16T21:50:03.794Z</gco:DateTime>
+        <gco:DateTime>2026-12-16T21:51:01.873Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -4386,7 +4386,7 @@ This data package includes: 1) a portion of the data from this experiment relati
 
 In light of the effort required to obtain these data and create data packages, we request all data users that, in addition to following the CC-BY license terms, they give attribution to the data providers and follow fair use guidelines: 1) respect the data providers, and provide helpful feedback on data quality, and 2) communicate and/or collaborate with Hakai Marna Wet Lab researchers and collaborators if you are considering using this dataset for manuscripts or other forms of reporting.</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+          <lan:textGroup>
             <lan:LocalisedCharacterString locale="#fr">Le changement climatique anthropique entraîne des changements écologiques généralisés à l&#39;échelle mondiale. La combinaison du réchauffement des océans à l&#39;échelle décennale et de la sévérité croissante des vagues de chaleur marines (MHW) a entraîné des changements importants dans la structure et le fonctionnement des écosystèmes marins, et a un impact sur les varech qui forment des habitats et les espèces associées. Plutôt que de se concentrer uniquement sur l&#39;impact du changement climatique sur des organismes ou des populations individuels, il est essentiel de prendre en compte ses effets sur l&#39;ensemble de l&#39;environnement et ses interactions avec d&#39;autres espèces. En particulier, la dynamique entre les hôtes et leurs communautés microbiennes dans des conditions climatiques changeantes reste mal comprise et nécessite des recherches plus approfondies. Ce projet vise à établir un ensemble de données de base complet sur la diversité microbienne et les principales communautés bactériennes associées aux varech du Pacifique Nord, en particulier Nereocystis luetkeana mais également Macrocystis spp.
 
 Ce paquet de données comprend : 1) une partie des données de cette expérience concernant la température du mésocosme et la chimie des carbonates et 2) les protocoles associés, le traitement et l&#39;analyse de ces données collectées par l&#39;équipe du Marna Wet Lab. Des données expérimentales supplémentaires sont détenues par nos collaboratrices Nora Salland et Laura Parfrey (UBC). 
@@ -4753,6 +4753,39 @@ Compte tenu des efforts nécessaires pour obtenir ces données et créer des pac
           </mco:useLimitation>
         </mco:MD_Constraints>
       </mri:resourceConstraints>
+      <mri:associatedResource>
+        <mri:MD_AssociatedResource>
+          <mri:name>
+            <cit:CI_Citation>
+              <cit:title xsi:type="lan:PT_FreeText_PropertyType">
+                <gco:CharacterString>Sentinels of Change Alliance Master Dataset. Salish Sea Biodiversity Monitoring 2023-2029</gco:CharacterString>
+                <lan:PT_FreeText>
+                  <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
+                    <lan:LocalisedCharacterString locale="#fr">Ensemble de données principal de l&#39;Alliance Sentinels of Change. Surveillance de la biodiversité de la mer des Salish 2023-2029</lan:LocalisedCharacterString>
+                  </lan:textGroup>
+                </lan:PT_FreeText>
+              </cit:title>
+              <cit:identifier>
+                <mcc:MD_Identifier>
+                  <mcc:authority>
+                    <cit:CI_Citation>
+                      <cit:title>
+                        <gco:CharacterString>DOI</gco:CharacterString>
+                      </cit:title>
+                    </cit:CI_Citation>
+                  </mcc:authority>
+                  <mcc:code>
+                    <gco:CharacterString>https://doi.org/10.21966/ekwk-r335</gco:CharacterString>
+                  </mcc:code>
+                </mcc:MD_Identifier>
+              </cit:identifier>
+            </cit:CI_Citation>
+          </mri:name>
+          <mri:associationType>
+            <mri:DS_AssociationTypeCode codeList="https://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#DS_AssociationTypeCode" codeListValue="largerWorkCitation"></mri:DS_AssociationTypeCode>
+          </mri:associationType>
+        </mri:MD_AssociatedResource>
+      </mri:associatedResource>
       <mri:supplementalInformation>
         <gco:CharacterString></gco:CharacterString>
       </mri:supplementalInformation>

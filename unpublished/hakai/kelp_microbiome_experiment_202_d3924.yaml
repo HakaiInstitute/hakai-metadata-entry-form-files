@@ -280,12 +280,21 @@ identification:
       \ des données, et 2) communiquer et/ou collaborer avec les chercheurs et collaborateurs\
       \ du Hakai Marna Wet Lab si vous envisagez d'utiliser cet ensemble de données\
       \ pour des manuscrits ou d'autres formes de reporting."
-    translations:
-      fr:
-        message: text translated using the Amazon translate service / texte traduit
-          à l'aide du service de traduction Amazon
-        verified: false
-  associated_resources: []
+  associated_resources:
+  - association_type: IsPartOf
+    association_type_iso: largerWorkCitation
+    authority: DOI
+    code: https://doi.org/10.21966/ekwk-r335
+    title:
+      en: Sentinels of Change Alliance Master Dataset. Salish Sea Biodiversity Monitoring
+        2023-2029
+      fr: Ensemble de données principal de l'Alliance Sentinels of Change. Surveillance
+        de la biodiversité de la mer des Salish 2023-2029
+      translations:
+        fr:
+          message: text translated using the Amazon translate service / texte traduit
+            à l'aide du service de traduction Amazon
+          verified: false
   dates:
     creation: '2025-05-24'
     publication: '2026-12-14'
@@ -344,7 +353,7 @@ identification:
         verified: false
 metadata:
   dates:
-    revision: '2026-12-16T21:50:03.794Z'
+    revision: '2026-12-16T21:51:01.873Z'
   identifier: d3924913-05c6-40e1-9d97-c1b3e90e7dd9
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/MW5Eq4S04UgsSO6scuUNXzYGtFL2/-OvHOEk3Rjzl9bO7fBwC
