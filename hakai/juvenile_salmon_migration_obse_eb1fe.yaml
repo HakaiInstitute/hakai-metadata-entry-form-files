@@ -74,13 +74,36 @@ distribution:
 - description:
     en: Technical Document
     fr: Document technique
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
   name:
     en: NPAFC Document
+    fr: Document du NPAFC
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
   url: https://npafc.org/wp-content/uploads/Public-Documents/2021/1943Canada.pdf
 - description:
     en: Dataset snapshot used in this analysis
+    fr: Capture d'écran du jeu de données utilisée dans cette analyse
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
   name:
     en: Dataset
+    fr: Ensemble de données
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
   url: https://github.com/HakaiInstitute/jsp-data/releases/tag/v1.2.0
 identification:
   abstract:
@@ -156,27 +179,27 @@ identification:
       - Autre
     taxa:
       en:
-      - Salmonidae
-      - Oncorhynchus kisutch
+      - Animalia
+      - Oncorhynchus
+      - Oncorhynchus tshawytscha
       - Oncorhynchus keta
+      - Oncorhynchus kisutch
+      - Salmoniformes
+      - Salmonidae
+      - Chordata
       - Oncorhynchus nerka
       - Oncorhynchus gorbuscha
-      - Salmoniformes
-      - Chordata
-      - Oncorhynchus tshawytscha
-      - Oncorhynchus
-      - Animalia
       fr:
-      - Salmonidae
-      - Oncorhynchus kisutch
+      - Animalia
+      - Oncorhynchus
+      - Oncorhynchus tshawytscha
       - Oncorhynchus keta
+      - Oncorhynchus kisutch
+      - Salmoniformes
+      - Salmonidae
+      - Chordata
       - Oncorhynchus nerka
       - Oncorhynchus gorbuscha
-      - Salmoniformes
-      - Chordata
-      - Oncorhynchus tshawytscha
-      - Oncorhynchus
-      - Animalia
   progress_code: completed
   project:
   - Juvenile Salmon Program
@@ -196,7 +219,7 @@ identification:
 metadata:
   dates:
     publication: '2021-11-19'
-    revision: '2026-05-11T19:34:08.941Z'
+    revision: '2026-12-16T19:21:14.113Z'
   identifier: eb1feb98-b11a-4663-b7ab-2216df8187bd
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/UTb9hNU3GJRK302QyaKNIvj2OiJ2/-MotsOF-96liGFn57nbC
