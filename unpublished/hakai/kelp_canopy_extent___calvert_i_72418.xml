@@ -1107,7 +1107,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-12-17T17:53:11.067Z</gco:DateTime>
+        <gco:DateTime>2026-12-17T18:15:34.880Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -1212,7 +1212,7 @@
           <cit:date>
             <cit:CI_Date>
               <cit:date>
-                <gco:Date>2006-08-01</gco:Date>
+                <gco:Date>2016-08-03</gco:Date>
               </cit:date>
               <cit:dateType>
                 <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="creation">creation</cit:CI_DateTypeCode>
@@ -2577,7 +2577,7 @@
         </cit:CI_Citation>
       </mri:citation>
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
-        <gco:CharacterString>Kelp extent has been manually digitized in ARC GIS using air photos / UAV imagery. Vector polygons delineate the boundaries of the kelp canopy at the surface of the water. All imagery is sourced from late July to August to reflect peak kelp extent for the season. Image resolution used to digitize the kelp canopy ranges from 25 cm - 10 cm. Attribute information recorded: kelp species, kelp bed size (square meters), kelp species latin name, kelp density, result confidence, and credit. For a full breakdown of attribute information see lower in the abstract. For 2012 and 2014 an additional metric was calculated to indicate the actual density of the kelp bed. A percentage of coverage was developed to determine the true density of kelp in each bed.
+        <gco:CharacterString>Kelp extent has been manually digitized in ARC GIS using air photos / UAV imagery. Vector polygons delineate the boundaries of the kelp canopy at the surface of the water. All imagery is sourced from late July to August to reflect peak kelp extent for the season. Image resolution used to digitize the kelp canopy ranges from 25 cm - 10 cm. Attribute information recorded: kelp species, kelp bed size (square meters), kelp species latin name, kelp density, result confidence, and credit. For a full breakdown of attribute information see lower in the abstract. 
 
 Date: August 3rd, 2016. 
 
@@ -2604,7 +2604,7 @@ Percent cover
 Dataset created by Jenn Burt and Keith Holmes. Simon Fraser University Volunteers: Amanda Schrack and Sebastian Mather, and Andrea Chee.
 Contact: data@hakai.org</gco:CharacterString>
         <lan:PT_FreeText>
-          <lan:textGroup>
+          <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
             <lan:LocalisedCharacterString locale="#fr">L&#39;étendue du varech a été numérisée manuellement dans ARC GIS à l&#39;aide de photos aériennes et d&#39;images de drones. Des polygones vectoriels délimitent les limites de la canopée de varech à la surface de l&#39;eau. Toutes les images proviennent de fin juillet à août pour refléter l&#39;étendue maximale du varech pendant la saison. La résolution d&#39;image utilisée pour numériser la canopée de varech varie de 25 cm à 10 cm. Informations sur les attributs enregistrées : espèce de varech, taille du lit de varech (mètres carrés), nom latin de l&#39;espèce de varech, densité de varech, confiance dans les résultats et crédit. Pour une ventilation complète des informations relatives aux attributs, voir plus bas dans le résumé. Pour 2012 et 2014, une métrique supplémentaire a été calculée pour indiquer la densité réelle du lit de varech. Un pourcentage de couverture a été établi pour déterminer la densité réelle de varech dans chaque lit.
 
 Date : 3 août 2016. 
@@ -2737,8 +2737,8 @@ Contactez : data@hakai.org</lan:LocalisedCharacterString>
             <gex:EX_TemporalExtent>
               <gex:extent>
                 <gml:TimePeriod gml:id="time_period">
-                  <gml:beginPosition>2006-08-01T19:00:00.000Z</gml:beginPosition>
-                  <gml:endPosition>2016-08-01T19:00:00.000Z</gml:endPosition>
+                  <gml:beginPosition>2016-08-03T19:00:00.000Z</gml:beginPosition>
+                  <gml:endPosition>2016-08-03T19:00:00.000Z</gml:endPosition>
                 </gml:TimePeriod>
               </gex:extent>
             </gex:EX_TemporalExtent>
