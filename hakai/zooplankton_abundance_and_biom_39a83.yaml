@@ -1,9 +1,9 @@
 contact:
 - inCitation: true
   individual:
-    email: kimberly.bedard@hakai.org
-    name: Bedard, Kimberly
-    orcid: https://orcid.org/0009-0003-0071-867X
+    email: danja.currieolsen@hakai.org
+    name: Currie-Olsen, Danja
+    orcid: https://orcid.org/0000-0002-9836-9476
   organization:
     city: Campbell River
     country: Canada
@@ -21,9 +21,9 @@ contact:
   - distributor
 - inCitation: true
   individual:
-    email: danja.currieolsen@hakai.org
-    name: Currie-Olsen, Danja
-    orcid: https://orcid.org/0000-0002-9836-9476
+    email: kimberly.bedard@hakai.org
+    name: Bedard, Kimberly
+    orcid: https://orcid.org/0009-0003-0071-867X
   organization:
     city: Campbell River
     country: Canada
@@ -144,9 +144,11 @@ identification:
       analyzing microscopy samples collected with vertical net hauls by the Hakai
       Ocean Observing Program. Each sample is preserved in 10% formalin and later
       counted under a microscope for taxonomic identification. These samples have
-      been collected biweekly to monthly since 2015 in the northern Strait of Georgia,
-      British Columbia, and approximately every 4-6 weeks since 2012 between Kwakshua
-      Channel and Rivers Inlet on British Columbia''s Central Coast.
+      been collected biweekly to monthly 2015-2026 in the northern Strait of Georgia,
+      British Columbia, and approximately every 4-6 weeks 2012-2021 between Kwakshua
+      Channel and Rivers Inlet on British Columbia''s Central Coast. This record includes
+      results from March 2016-October 2017 on the Central Coast, and January 2023-January
+      2026 near Quadra Island.
 
 
       This data package includes:
@@ -154,9 +156,8 @@ identification:
       - Zooplankton biomass and abundance determined via taxonomic identification
 
 
-      Data will be made publicly available upon paper publication, but until then
-      users are encouraged to reach out to request data access and for collaboration
-      opportunities.'
+      Data packages only include results that have gone through our metadata QC protocol.
+      Users can reach out to request data not included and for collaborative opportunities.'
     fr: 'Cet ensemble de données contient des données sur l''abondance et la biomasse
       du zooplancton obtenues à partir de l''analyse d''échantillons microscopiques
       prélevés au moyen de filets verticaux par le programme d''observation de l''océan
@@ -175,6 +176,11 @@ identification:
       Les données seront mises à la disposition du public dès leur publication sur
       papier, mais d''ici là, les utilisateurs sont invités à nous contacter pour
       demander l''accès aux données et pour connaître les opportunités de collaboration.'
+    translations:
+      fr:
+        message: text translated using the Amazon translate service / texte traduit
+          à l'aide du service de traduction Amazon
+        verified: false
   associated_resources:
   - association_type: IsSupplementTo
     association_type_iso: crossReference
@@ -291,7 +297,7 @@ instruments:
 metadata:
   dates:
     publication: '2025-08-12'
-    revision: '2026-10-29T18:07:08.338Z'
+    revision: '2026-12-17T21:10:36.499Z'
   identifier: 39a83551-ab8e-45be-a564-cece4b229371
   language: en
   maintenance_note: Generated from https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/jnK2pbrIzbMBHpSiUOi8XDUeev93/-ODO1YbIGbR3Rd8hvLxT
