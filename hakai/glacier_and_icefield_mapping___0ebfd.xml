@@ -505,7 +505,7 @@
   <mdb:dateInfo>
     <cit:CI_Date>
       <cit:date>
-        <gco:DateTime>2026-06-09T17:20:43.857Z</gco:DateTime>
+        <gco:DateTime>2026-12-28T17:04:13.989Z</gco:DateTime>
       </cit:date>
       <cit:dateType>
         <cit:CI_DateTypeCode codeList="http://standards.iso.org/iso/19115/resources/Codelists/cat/codelists.xml#CI_DateTypeCode" codeListValue="revision">revision</cit:CI_DateTypeCode>
@@ -974,7 +974,9 @@
         </cit:CI_Citation>
       </mri:citation>
       <mri:abstract xsi:type="lan:PT_FreeText_PropertyType">
-        <gco:CharacterString>Snow and glacier mapping using the Airborne Coastal Observatory airplane in 2019. Data captured includes high resolution imagery and LiDAR surface models.
+        <gco:CharacterString>This dataset is currently under embargo and will be made publicly available following the publication of the associated research. The embargo will be lifted at the end of 2027 at the latest.
+
+Snow and glacier mapping using the Airborne Coastal Observatory airplane in 2019. Data captured includes high resolution imagery and LiDAR surface models.
 Missions covered in 2019:
 4018 - Mount Waddington
 4012 - Place Glacier
@@ -1012,42 +1014,44 @@ Aerial cameras: two fully integrated Phaseone Industrial iXU-RS1000 medium forma
 Hyperspectral Sensor: manufacturer: Specim, model: AisaFENIX 384, spectral range: 380 - 2500 nm</gco:CharacterString>
         <lan:PT_FreeText>
           <lan:textGroup xlink:href="https://cioos.ca/translation_method" xlink:role="translation" xlink:title="text translated using the Amazon translate service / texte traduit à l&#39;aide du service de traduction Amazon">
-            <lan:LocalisedCharacterString locale="#fr">Cartographie de la neige et des glaciers à l&#39;aide de l&#39;avion Airborne Coastal Observatory en 2019. Les données capturées incluent des images haute résolution et des modèles de surface LiDAR.
+            <lan:LocalisedCharacterString locale="#fr">Cet ensemble de données est actuellement sous embargo et sera mis à la disposition du public après la publication de la recherche associée. L&#39;embargo sera levé fin 2027 au plus tard.
+
+Cartographie de la neige et des glaciers à l&#39;aide de l&#39;avion de l&#39;Observatoire côtier aéroporté en 2019. Les données capturées incluent des images haute résolution et des modèles de surface LiDAR.
 Missions couvertes en 2019 :
 4018 - Mont Waddington
 4012 - Place Glacier
-4009 - Glacier Nordique
+4009 - Glacier nordique
 4003 - Champ de glace Columbia
 4020 - Glacier Homathko
 4017 - Glacier Illecillewaet
-4011 - Glacier Klinaklini
-4008 - Glaciers Yoho Peyto
-4005 - Glacier Zillmer
+4011 - Glacier de Klinaklini
+4008 - Glaciers de Yoho Peyto
+4005 - Glacier du Zillmer
 4002 - Glaciers Gilbert Lillooet
 4019 - Glacier Lillooet
-4016 - Glacier Stein
-4013 - Bridge Glacier
-4010 - Glacier Haig
+4016 - Glacier de Stein
+4013 - Pont Glacier
+4010 - Glacier de Haig
 4007 - Glacier Conrad
-4004 - Castle Glacier
+4004 - Glacier du château
 
 La collecte des données a eu lieu de septembre à novembre 2019.
 
-Une liste complète et une carte des emplacements de capture de données peuvent être observées dans les ressources associées ou contactez data@hakai.org pour plus d&#39;informations.
+Une liste complète et une carte des emplacements de capture de données peuvent être consultées dans les ressources associées ou contacter data@hakai.org pour plus d&#39;informations.
 
-Vous trouverez ci-dessous un bref aperçu de l&#39;Observatoire côtier aéroporté (ACO) et du type de données collectées. Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité des données, le logiciel utilisé et un résumé des résultats, veuillez contacter data@hakai.org
-L&#39;ACO est une plateforme de télédétection aérienne utilisée par l&#39;Institut Hakai pour étudier en détail les paysages. Un avion Piper Navajo est équipé d&#39;un ensemble de capteurs de cartographie aéroportés intégrés installés pour collecter des données de concert. L&#39;avion est exploité et entretenu par Kisik Aerial Surveys (Delta, BC). 
+Vous trouverez ci-dessous un bref aperçu de l&#39;Observatoire côtier aéroporté (ACO) et du type de données collectées. Pour plus d&#39;informations sur le post-traitement, l&#39;assurance qualité des données, les logiciels utilisés et le résumé des résultats, veuillez contacter data@hakai.org
+L&#39;ACO est une plateforme de télédétection aérienne utilisée par l&#39;Institut Hakai pour étudier les paysages en détail. Un avion Piper Navajo transporte un ensemble de capteurs cartographiques aéroportés intégrés installés pour collecter des données de concert. L&#39;avion est exploité et entretenu par Kisik Aerial Surveys (Delta, Colombie-Britannique). 
 
 Produits de données disponibles : 
-Données Lidar (LAZ) - nuage de points classifiés - modèle de surface numérique - modèle numérique de terrain. 
-Données d&#39;image (TIFF) — orthophotos 4 bandes — RGB et NIR. 
+Données lidar (LAZ) - nuage de points classifié — modèle numérique de surface — modèle numérique de terrain. 
+Données d&#39;image (TIFF) — Orthophotos à 4 bandes — RGB et NIR. 
 Données hyperspectrales (pas toujours capturées).
-Un rapport de projet détaillé avec le résumé de l&#39;acquisition, du traitement et de l&#39;ensemble du matériel/logiciel est disponible (PDF).
+Un rapport de projet détaillé contenant le résumé de l&#39;acquisition, du traitement et de l&#39;ensemble du matériel et des logiciels est disponible (PDF).
 Panne des capteurs et des instruments :
-Système de navigation à inertie : Fabricant : Applanix (Canada), modèle IMU : POS AV 510 IMAR, modèle GNSS : Trimble AV39.
-Capteur laser : scanner laser aéroporté longue portée Riegl LMS-Q 780. La densité de points par projet et paysage varie de 1 à 12 points par mètre carré.
-Caméras aériennes : deux appareils photo moyen format Phaseone Industrial iXU-RS1000 entièrement intégrés, résolution : 100MP, objectif : 50mm f/4.0 Rodenstock.
-Capteur hyperspectral : fabricant : Specim, modèle : AisaFenix 384, plage spectrale : 380 - 2500 nm</lan:LocalisedCharacterString>
+Système de navigation inertielle : Fabricant : Applanix (Canada), modèle IMU : POS AV 510 IMAR, modèle GNSS : Trimble AV39.
+Capteur laser : scanner laser aéroporté à longue portée Riegl LMS-Q 780. La densité de points varie de 1 à 12 points par mètre carré par projet et par paysage.
+Caméras aériennes : deux caméras de format moyen Phaseone Industrial iXU-RS1000 entièrement intégrées, résolution : 100 MP, objectif : 50 mm f/4.0 Rodenstock.
+Capteur hyperspectral : fabricant : Specim, modèle : AISAfenix 384, plage spectrale : 380 - 2500 nm</lan:LocalisedCharacterString>
           </lan:textGroup>
         </lan:PT_FreeText>
       </mri:abstract>
