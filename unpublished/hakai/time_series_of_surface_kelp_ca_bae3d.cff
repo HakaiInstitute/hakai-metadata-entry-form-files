@@ -1,0 +1,128 @@
+abstract: 'This data package contains a time series of surface canopy area of giant
+  kelp (Macrocystis pyrifera) and bull kelp (Nereocystis luetkeana) derived from remotely
+  piloted aerial system (RPAS, or drone) surveys of the outer coast of northwest Calvert
+  Island, Central Coast, British Columbia, Canada. Surveys cover the coast from 7th
+  Beach north to Choked Passage, including West Beach and North Beach. They were flown
+  each summer from 2015 to 2019 and from 2021 to 2026; no drone survey of this area
+  was flown in 2020. The kelp canopy is the portion of fronds, stipes and blades floating
+  on the water surface. These data are collected by the Hakai Institute Habitat Mapping
+  Program, which documents long-term trends in kelp forest dynamics and their drivers
+  at local, regional and coast-wide scales in British Columbia.
+
+
+  The area surveyed differed between years, so each orthomosaic outline is included.
+  Canopy area should be compared between years only within the area imaged in both
+  years.
+
+
+  Surveys were flown in July or August at low tide and collected RGB imagery, which
+  is processed into orthomosaics. The kelp delineation method changed over the series:
+  VARI pixel classification with expert species assignment from 2015 to 2019, then
+  the Hakai machine learning tool Habitat-Mapper (formerly Kelp-O-Matic) from 2021
+  onwards. The method for each survey is recorded in the delin_meth attribute. All
+  outputs were reviewed by a trained analyst.
+
+
+  This data package includes:
+
+  - A file geodatabase with polygon vector features of kelp canopy by species for
+  each survey (211,117 polygons, 18 surveys), and the valid-data outline of each of
+  the 21 source orthomosaics
+
+  - A metadata report (.pdf) which describes the surveys, imagery collection, orthomosaic
+  production and kelp delineation
+
+  - Data dictionaries (.csv) for both layers, and a location map
+
+
+  Coordinate system: NAD83 / BC Albers (EPSG:3005)
+
+
+  This data package is freely available to everyone, following the principles of equitable
+  access and benefit sharing. However, we expect all data users to give attribution
+  to the data providers (read our data license) and the use of these data should happen
+  in the light of fair use, i.e.: 1) respect the data providers, and provide helpful
+  feedback on data quality, and 2) communicate and/or collaborate with the providers
+  if you are considering using this dataset for manuscripts or other forms of reporting.'
+authors:
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  email: data@hakai.org
+  family-names: Reshitnyk
+  given-names: Luba
+  orcid: https://orcid.org/0000-0003-0282-724X
+  website: https://www.hakai.org/
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  family-names: Guyn
+  given-names: Alex
+  orcid: https://orcid.org/0009-0001-3208-4283
+  website: https://www.hakai.org/
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  family-names: Tan
+  given-names: Sen-Huy
+  website: https://www.hakai.org/
+- affiliation: Hakai Institute
+  city: Campbell River
+  country: CA
+  family-names: Holmes
+  given-names: Keith
+  orcid: https://orcid.org/0000-0001-8796-8222
+  website: https://www.hakai.org/
+- city: Campbell River
+  country: CA
+  email: data@hakai.org
+  name: Hakai Institute
+  website: https://www.hakai.org/
+cff-version: 1.2.0
+date-released: '2026-12-30'
+identifiers:
+- description: ca.cioos Unique Identifier
+  type: other
+  value: bae3d659-18de-4470-9ca5-14898b093f1f
+- description: Metadata record URL
+  type: url
+  value: https://catalogue.hakai.org/dataset/ca-cioos_bae3d659-18de-4470-9ca5-14898b093f1f
+- description: DOI
+  type: doi
+  value: 10.21966/xhzt-2v65
+- description: Metadata Form used to generate this record
+  type: url
+  value: https://hakaiinstitute.github.io/hakai-metadata-entry-form#/en/hakai/owhqxLMKaJdQBPGxgc2FH82HfLp1/-P8qm3d3s1d5zPpZNW5G
+- description: 'Dataset - Time series of surface kelp canopy area derived from RPAS
+    surveys, northwest Calvert Island: GitHub repository with the file geodatabase
+    (kelp canopy polygons by species for each survey, and orthomosaic outlines), metadata
+    report, data dictionaries and location map.'
+  type: url
+  value: https://github.com/HakaiInstitute/nwcalvert-kelp-drone-mapping-data
+keywords:
+- Calvert Island
+- Central Coast
+- Chromista
+- Laminariaceae
+- Laminariales
+- Macrocystis
+- Macrocystis pyrifera
+- Nereocystis
+- Nereocystis luetkeana
+- Ochrophyta
+- Phaeophyceae
+- bull kelp
+- drone
+- giant kelp
+- kelp
+- kelp forest
+- macroalgalCanopyCoverAndComposition
+- remotely piloted aircraft system
+license: CC-BY-4.0
+license-url: https://creativecommons.org/licenses/by/4.0
+message: If you use this software, please cite it as below
+title: Time series of surface kelp canopy area derived from remotely piloted aerial
+  systems surveys, northwest Calvert Island, British Columbia
+type: dataset
+url: https://catalogue.hakai.org/dataset/ca-cioos_bae3d659-18de-4470-9ca5-14898b093f1f
+version: '1.0'
